@@ -89,8 +89,8 @@ You need: **Python 3.12 or newer**, **Blender 4.x or 5.x**, and an **Anthropic A
    `python` entries under Settings > Apps > Advanced app settings > App execution aliases.
 2. **Open a terminal in the project folder.** In File Explorer open the `blockout_studio` folder, click the address bar, type `cmd`, Enter.
 3. **Install the one dependency:** `python -m pip install requests`
-4. **Add your key.** Get one at the Anthropic console (Settings > API Keys > Create Key; add credit under Billing first).
-   Then run `copy .env.example .env` and `notepad .env`. Make the first line `ANTHROPIC_API_KEY=` followed by your key
+4. **Create your own `.env` file (it is not included in the download or on GitHub, on purpose, because it holds your secret key).** Get a key at the Anthropic console (Settings > API Keys > Create Key; add credit under Billing first).
+   Then copy the template: `copy .env.example .env` and `notepad .env`. Make the first line `ANTHROPIC_API_KEY=` followed by your key
    (no spaces, no quotes), and save. Blender is found automatically; if not, add
    `BLENDER_BIN=C:\Program Files\Blender Foundation\Blender 5.3\blender.exe`.
 5. **Start the site:** `python app.py`, then open <http://127.0.0.1:8765> in your browser.
