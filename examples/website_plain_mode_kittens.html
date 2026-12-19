@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)http://127.0.0.1:8765/ -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><title>Blockout Studio</title>
+<style>body{font:15px system-ui;max-width:920px;margin:30px auto;padding:0 16px;color:#222}
+h1{margin-bottom:0}small{color:#666}label{display:block;margin:18px 0 4px;font-weight:600}
+textarea{width:100%;height:120px}button{margin-top:12px;padding:9px 20px;font-size:15px}
+#log{background:#111;color:#9f9;padding:10px;white-space:pre-wrap;font:13px monospace;max-height:240px;overflow:auto}
+.row img{height:120px;margin:3px;border:1px solid #ccc}.warn{color:#a50}iframe{width:100%;height:560px;border:1px solid #ccc}
+.box{border:1px solid #ccd;background:#f7f8ff;padding:10px 14px;margin:14px 0}</style>
+</head><body><h1>Blockout Studio</h1><small>Photos + story in, logical Blender file out. Every run is saved in the <b>jobs</b> folder.</small>
+<p id="prev">Open an earlier job: <select id="sel"><option value="">-</option><option value="2026-12-19_1750_a-small-blue-robot-enters-thro">2026-12-19_1750_a-small-blue-robot-enters-thro (0 v)</option><option value="2026-12-19_1742_a-small-blue-robot-enters-thro">2026-12-19_1742_a-small-blue-robot-enters-thro (0 v)</option></select></p>
+<label>1. Environment photos (optional - leave empty to describe the place in the story)</label><input type="file" id="env" accept="image/*" multiple="">
+<label>2. Asset photos (optional; each file name becomes the asset name, e.g. robot.png)</label><input type="file" id="assets" accept="image/*" multiple="">
+<label>3. Story (what happens, in order; describe the place if you gave no photos)</label>
+<textarea id="story">A small blue robot enters through the door, walks to the left table, picks up the orange box and puts it on the right table, then waits.</textarea>
+<button id="go">Build the Blender scene</button>
+<div id="out"><h3>Working...</h3><div id="log">Job started.
+Claude is writing the script (round 1)...
+1 problem(s) found: The script failed: line 14: unknown colour 'darkgreen' (use one of red, green, blue, yellow, orange, purple, pink, brown, grey, gray, white, black, tan, cyan or #rrggbb)
+Claude is writing the script (round 2)...
+2 problem(s) found: [speed] 'kitten_1' moves too fast for a character (limit 2.2 m/s, reaches 4.0 m/s) (t=0.0-10.0s); [speed] 'kitten_2' moves too fast for a character (limit 2.2 m/s, reaches 4.0 m/s) (t=0.0-10.0s)
+Claude is writing the script (round 3)...
+Logic checks passed.
+Building preview in Blender...
+Claude is checking the preview frames...
+Claude approved the preview.
+Rendering the final blockout video...</div><h3>2026-12-19_1804_two-kittens-running-in-a-valle - version 1</h3><p><a href="http://127.0.0.1:8765/files/2026-12-19_1804_two-kittens-running-in-a-valle/v1/scene.blend">scene.blend</a> | <a href="http://127.0.0.1:8765/files/2026-12-19_1804_two-kittens-running-in-a-valle/v1/blockout.mp4">blockout.mp4</a> | <a href="http://127.0.0.1:8765/files/2026-12-19_1804_two-kittens-running-in-a-valle/v1/script.py">script.py</a> | <a href="http://127.0.0.1:8765/files/2026-12-19_1804_two-kittens-running-in-a-valle/v1/summary.md">summary.md</a> | saved in <code>jobs/2026-12-19_1804_two-kittens-running-in-a-valle/v1</code></p><div class="row"><a href="./Blockout Studio literally_files/frame_0061.png"><img src="./Blockout Studio literally_files/frame_0061.png"></a><a href="./Blockout Studio literally_files/frame_0181.png"><img src="./Blockout Studio literally_files/frame_0181.png"></a></div><h3>Director sheet</h3><iframe src="./Blockout Studio literally_files/summary.html"></iframe><div class="box"><b>Want a change?</b> Tell Claude what to fix and it re-shoots a new version (v2) in the same folder.<textarea id="fb" placeholder="e.g. make shot 3 closer to the kittens; slow the robot down"></textarea><button id="re">Reshoot</button></div></div>
+<script>
+const $=id=>document.getElementById(id);
+const H={'content-type':'application/json','X-Blockout':'1'};
+async function prep(f){try{const b=await createImageBitmap(f);const s=Math.min(1,1568/Math.max(b.width,b.height));
+  const c=document.createElement('canvas');c.width=Math.round(b.width*s);c.height=Math.round(b.height*s);
+  const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(b,0,0,c.width,c.height);
+  return{name:f.name.replace(/\.[^.]+$/,'')+'.jpg',type:'image/jpeg',data:c.toDataURL('image/jpeg',0.88).split(',')[1]}}
+  catch(e){return await new Promise(r=>{const x=new FileReader();x.onload=()=>r({name:f.name,type:f.type,data:x.result.split(',')[1]});x.readAsDataURL(f)})}}
+async function post(path,obj){const r=await fetch(path,{method:'POST',headers:H,body:JSON.stringify(obj)});return r.json()}
+$('go').onclick=async()=>{
+  if(!$('story').value.trim()){alert('Write a story first.');return}
+  const env=await Promise.all([...$('env').files].map(prep)),assets=await Promise.all([...$('assets').files].map(prep));
+  begin(await post('/start',{env,assets,story:$('story').value}))};
+function begin(j){if(j.error){$('out').innerHTML='<p class=warn>'+j.error+'</p>';return}
+  $('go').disabled=true;$('out').innerHTML='<h3>Working...</h3><div id=log></div>';poll(j.id)}
+async function poll(id){
+  const s=await (await fetch('/status/'+id)).json();
+  if($('log')){$('log').textContent=s.log.join('\n');$('log').scrollTop=1e9}
+  if(s.status==='running'){setTimeout(()=>poll(id),2000);return}
+  $('go').disabled=false;show(id,s)}
+function show(id,s){
+  const J=s.job,f=n=>'/files/'+id+'/'+n;let h='';
+  if(s.status==='error')h+='<p class=warn>Failed: '+s.error+'</p>';
+  if(J&&J.versions.length){const V=J.versions[J.versions.length-1];
+    h+='<h3>'+id+' - version '+V.v+'</h3><p><a href="'+f(V.blend)+'">scene.blend</a> | '+(V.video?'<a href="'+f(V.video)+'">blockout.mp4</a> | ':'')
+      +'<a href="'+f(V.script)+'">script.py</a> | <a href="'+f(V.summary_md)+'">summary.md</a> | saved in <code>jobs/'+id+'/v'+V.v+'</code></p>';
+    h+='<div class=row>'+V.stills.map(x=>'<a href="'+f(x)+'"><img src="'+f(x)+'"></a>').join('')+'</div>';
+    h+='<h3>Director sheet</h3><iframe src="'+f(V.summary)+'"></iframe>';
+    h+='<div class=box><b>Want a change?</b> Tell Claude what to fix and it re-shoots a new version (v'+(V.v+1)+') in the same folder.'
+      +'<textarea id=fb placeholder="e.g. make shot 3 closer to the kittens; slow the robot down"></textarea><button id=re>Reshoot</button></div>';
+    if(J.versions.length>1)h+='<p>Earlier versions: '+J.versions.slice(0,-1).map(v=>'<a href="'+f(v.summary)+'">v'+v.v+'</a>').join(' | ')+'</p>'}
+  $('out').insertAdjacentHTML('beforeend',h);
+  if($('re'))$('re').onclick=async()=>{const t=$('fb').value.trim();if(!t)return;
+    $('re').disabled=true;$('out').innerHTML='<h3>Re-shooting...</h3><div id=log></div>';begin(await post('/refine',{id:id,feedback:t}))}}
+async function jobs(){const j=await (await fetch('/jobs')).json();if(!j.length)return;
+  $('prev').innerHTML='Open an earlier job: <select id=sel><option value="">-</option>'+j.map(x=>'<option value="'+x.id+'">'+x.id+' ('+x.versions+' v)</option>').join('')+'</select>';
+  $('sel').onchange=async e=>{if(e.target.value){$('out').innerHTML='';const s=await (await fetch('/status/'+e.target.value)).json();show(e.target.value,s)}}}
+jobs();
+</script></body></html>

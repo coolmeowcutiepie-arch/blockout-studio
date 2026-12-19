@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)http://127.0.0.1:8765/ -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><title>Blockout Studio</title>
+<style>body{font:15px system-ui;max-width:920px;margin:30px auto;padding:0 16px;color:#222}
+h1{margin-bottom:0}small{color:#666}label{display:block;margin:18px 0 4px;font-weight:600}
+textarea{width:100%;height:120px}button{margin-top:12px;padding:9px 20px;font-size:15px}
+#log{background:#111;color:#9f9;padding:10px;white-space:pre-wrap;font:13px monospace;max-height:240px;overflow:auto}
+.row img{height:120px;margin:3px;border:1px solid #ccc}.warn{color:#a50}iframe{width:100%;height:560px;border:1px solid #ccc}
+.box{border:1px solid #ccd;background:#f7f8ff;padding:10px 14px;margin:14px 0}</style>
+</head><body><h1>Blockout Studio</h1><small>Photos + story in (choose Story or Plain mode), logical Blender file out. Every run is saved in the <b>jobs</b> folder.</small>
+<p id="prev"></p>
+<label>1. Environment photos<br><small>(optional - leave empty to describe the place in the story)</small></label><input type="file" id="env" accept="image/*" multiple="">
+<label>2. Asset photos<br><small>(optional - each file name becomes the asset name, e.g. robot.png)</small></label><input type="file" id="assets" accept="image/*" multiple="">
+<label>3. Story<br><small>(a one-line idea is enough: Claude expands it into a full story. Leave it EMPTY if you add a photo: Claude then rebuilds the scene shown in the photo, seen from the photo's own viewpoint)</small></label>
+<textarea id="story">A small blue robot enters through the door, walks to the left table, picks up the orange box and puts it on the right table, then waits.</textarea>
+<label>Mode</label><div><label><input type="radio" name="mode" value="story" checked=""> <b>Story</b> - Claude invents the world, a small story and several camera shots</label><br><label><input type="radio" name="mode" value="plain"> <b>Plain</b> - Claude builds exactly what you typed, nothing added</label></div>
+<button id="go">Build the Blender scene</button>
+<div id="out"><h3>Working...</h3><div id="log">Job started.
+[0:00] Claude is planning and writing the script...
+[1:55] Thinking: on (adaptive: the model decides how long to think)
+[2:09] 40 problem(s) found, asking Claude to fix: [overlap] 'River0' and 'River1' are inside each other (t=0.0-32.0s); [overlap] 'River1' and 'River2' are inside each other (t=0.0-32.0s); [overlap] 'River1' and 'RiverRock1' are inside each other (t=0
+[3:13] 10 problem(s) found, asking Claude to fix: [frame] shot 3: 'Ginger' is outside the picture (x=-1.05 y=-0.69, must be within -1..1) (t=11.0-15.1s); [frame] shot 3: 'Smokey' is outside the picture (x=-0.33 y=-1.82, must be within -1..1) (t=11.0-
+[7:35] 1 problem(s) found, asking Claude to fix: [frame] shot 4: 'Smokey' is hidden behind 'Ginger' (t=19.9-20.0s)
+[8:27] Building a preview in Blender (look 1)...
+[8:46] Claude is looking at the render...
+[9:45] Building a preview in Blender (look 2)...
+[10:01] Claude is looking at the render...
+[11:15] Building a preview in Blender (look 3)...
+[11:32] Claude is looking at the render...
+[11:39] Rendering the final blockout video...</div><h3>2026-12-19_2023_two-kittens-running-in-a-valle - version 1</h3><p><a href="http://127.0.0.1:8765/files/2026-12-19_2023_two-kittens-running-in-a-valle/v1/scene.blend">scene.blend</a> | <a href="http://127.0.0.1:8765/files/2026-12-19_2023_two-kittens-running-in-a-valle/v1/blockout.mp4">blockout.mp4</a> | <button id="ob" data-v="1">Open in Blender (camera view, block colours)</button> | <a href="http://127.0.0.1:8765/files/2026-12-19_2023_two-kittens-running-in-a-valle/v1/script.py">script.py</a> | <a href="http://127.0.0.1:8765/files/2026-12-19_2023_two-kittens-running-in-a-valle/v1/summary.md">summary.md</a> | saved in <code>jobs/2026-12-19_2023_two-kittens-running-in-a-valle/v1</code></p><div class="row"><a href="./Blockout Studio Story Mode_files/frame_0061.png"><img src="./Blockout Studio Story Mode_files/frame_0061.png"></a><a href="./Blockout Studio Story Mode_files/frame_0193.png"><img src="./Blockout Studio Story Mode_files/frame_0193.png"></a><a href="./Blockout Studio Story Mode_files/frame_0325.png"><img src="./Blockout Studio Story Mode_files/frame_0325.png"></a><a href="./Blockout Studio Story Mode_files/frame_0433.png"><img src="./Blockout Studio Story Mode_files/frame_0433.png"></a><a href="./Blockout Studio Story Mode_files/frame_0529.png"><img src="./Blockout Studio Story Mode_files/frame_0529.png"></a><a href="./Blockout Studio Story Mode_files/frame_0625.png"><img src="./Blockout Studio Story Mode_files/frame_0625.png"></a><a href="./Blockout Studio Story Mode_files/frame_0721.png"><img src="./Blockout Studio Story Mode_files/frame_0721.png"></a></div><h3>Director sheet</h3><iframe src="./Blockout Studio Story Mode_files/summary.html"></iframe><div class="box"><b>Want a change?</b> Tell Claude what to fix and it re-shoots a new version (v2) in the same folder.<textarea id="fb" placeholder="e.g. make shot 3 closer to the kittens; slow the robot down"></textarea><button id="re">Reshoot</button></div></div>
+<script>
+const $=id=>document.getElementById(id);
+const H={'content-type':'application/json','X-Blockout':'1'};
+async function prep(f){try{const b=await createImageBitmap(f);const s=Math.min(1,1568/Math.max(b.width,b.height));
+  const c=document.createElement('canvas');c.width=Math.round(b.width*s);c.height=Math.round(b.height*s);
+  const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(b,0,0,c.width,c.height);
+  return{name:f.name.replace(/\.[^.]+$/,'')+'.jpg',type:'image/jpeg',data:c.toDataURL('image/jpeg',0.88).split(',')[1]}}
+  catch(e){return await new Promise(r=>{const x=new FileReader();x.onload=()=>r({name:f.name,type:f.type,data:x.result.split(',')[1]});x.readAsDataURL(f)})}}
+async function post(path,obj){const r=await fetch(path,{method:'POST',headers:H,body:JSON.stringify(obj)});return r.json()}
+$('go').onclick=async()=>{
+  if(!$('story').value.trim()&&!$('env').files.length&&!$('assets').files.length){alert('Write a story or add a photo first.');return}
+  const env=await Promise.all([...$('env').files].map(prep)),assets=await Promise.all([...$('assets').files].map(prep));
+  begin(await post('/start',{env,assets,story:$('story').value,mode:document.querySelector('input[name=mode]:checked').value}))};
+function begin(j){if(j.error){$('out').innerHTML='<p class=warn>'+j.error+'</p>';return}
+  $('go').disabled=true;$('out').innerHTML='<h3>Working...</h3><div id=log></div>';poll(j.id)}
+async function poll(id){
+  const s=await (await fetch('/status/'+id)).json();
+  if($('log')){$('log').textContent=s.log.join('\n');$('log').scrollTop=1e9}
+  if(s.status==='running'){setTimeout(()=>poll(id),2000);return}
+  $('go').disabled=false;show(id,s)}
+function show(id,s){
+  const J=s.job,f=n=>'/files/'+id+'/'+n;let h='';
+  if(s.status==='error')h+='<p class=warn>Failed: '+s.error+'</p>';
+  if(J&&J.versions.length){const V=J.versions[J.versions.length-1];
+    h+='<h3>'+id+' - version '+V.v+'</h3><p><a href="'+f(V.blend)+'">scene.blend</a> | '+(V.video?'<a href="'+f(V.video)+'">blockout.mp4</a> | ':'')
+      +'<button id=ob data-v="'+V.v+'">Open in Blender (camera view, block colours)</button> | <a href="'+f(V.script)+'">script.py</a> | <a href="'+f(V.summary_md)+'">summary.md</a> | saved in <code>jobs/'+id+'/v'+V.v+'</code></p>';
+    h+='<div class=row>'+V.stills.map(x=>'<a href="'+f(x)+'"><img src="'+f(x)+'"></a>').join('')+'</div>';
+    h+='<h3>Director sheet</h3><iframe src="'+f(V.summary)+'"></iframe>';
+    h+='<div class=box><b>Want a change?</b> Tell Claude what to fix and it re-shoots a new version (v'+(V.v+1)+') in the same folder.'
+      +'<textarea id=fb placeholder="e.g. make shot 3 closer to the kittens; slow the robot down"></textarea><button id=re>Reshoot</button></div>';
+    if(J.versions.length>1)h+='<p>Earlier versions: '+J.versions.slice(0,-1).map(v=>'<a href="'+f(v.summary)+'">v'+v.v+'</a>').join(' | ')+'</p>'}
+  $('out').insertAdjacentHTML('beforeend',h);
+  if($('ob'))$('ob').onclick=async()=>{const r=await post('/open',{id:id,v:+$('ob').dataset.v});if(r.error)alert(r.error)};
+  if($('re'))$('re').onclick=async()=>{const t=$('fb').value.trim();if(!t)return;
+    $('re').disabled=true;$('out').innerHTML='<h3>Re-shooting...</h3><div id=log></div>';begin(await post('/refine',{id:id,feedback:t}))}}
+async function jobs(){const j=await (await fetch('/jobs')).json();if(!j.length)return;
+  $('prev').innerHTML='Open an earlier job: <select id=sel><option value="">-</option>'+j.map(x=>'<option value="'+x.id+'">'+x.id+' ('+x.versions+' v)</option>').join('')+'</select>';
+  $('sel').onchange=async e=>{if(e.target.value){$('out').innerHTML='';const s=await (await fetch('/status/'+e.target.value)).json();show(e.target.value,s)}}}
+jobs();
+</script></body></html>
