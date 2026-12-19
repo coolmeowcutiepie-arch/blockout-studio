@@ -12,7 +12,7 @@ Pick one under the story box:
 - **Plain** - Claude builds your idea with the building commands and nothing else added. It decides the details itself, but no one pushes it to invent.
 - **Story** - the same, and Claude is also asked to invent the world, a small story, the camera shots and the lighting before it builds. The plan and the lighting notes appear on the director sheet.
 
-Run both on the same idea to see what the extra invention adds. Example results for "two kittens running in a valley with a river" are in `examples/`: `plain_mode_kittens.blend` and `story_mode_kittens.blend` (open in Blender, press Numpad 0 and Space). `examples/website_story_mode_kittens.html` and `examples/website_plain_mode_kittens.html` are saved copies of the site page after a run (the preview pictures and director sheet are not included, so only the text and log show). Screenshots: `examples/images/story_mode_kittens.png` and `story_mode_kittens_topdown.png` (Story mode) and `examples/images/plain_mode_kittens_overview.png` and `plain_mode_kittens_camera_view.png` (Plain mode). The sheet says which mode made it. Photos work the same in both modes.
+Run both on the same idea to see what the extra invention adds. Example results for "two kittens running in a valley with a river" are in `examples/`: `plain_mode_kittens.blend` and `story_mode_kittens.blend` (open in Blender, press Numpad 0 and Space). `examples/website_story_mode_kittens.html` and `examples/website_plain_mode_kittens.html` are saved copies of the site page after a run (the preview pictures and director sheet are not included, so only the text and log show). Screenshots: `examples/images/story_mode_kittens_camera_view.png` and `story_mode_kittens_topdown.png` (Story mode) and `examples/images/plain_mode_kittens_overview.png` and `plain_mode_kittens_camera_view.png` (Plain mode). The sheet says which mode made it. Photos work the same in both modes.
 Lighting is written as notes on the sheet (for the video generator); the Blender render itself uses flat block colours.
 
 ### Example: "Two kittens running in a valley with a river"
@@ -20,7 +20,49 @@ Lighting is written as notes on the sheet (for the video generator); the Blender
 | | Top-down view | Camera view |
 |---|---|---|
 | **Plain** | ![Plain mode, top-down](examples/images/plain_mode_kittens_overview.png) | ![Plain mode, camera view](examples/images/plain_mode_kittens_camera_view.png) |
-| **Story** | ![Story mode, top-down](examples/images/story_mode_kittens_topdown.png) | ![Story mode, camera view](examples/images/story_mode_kittens.png) |
+| **Story** | ![Story mode, top-down](examples/images/story_mode_kittens_topdown.png) | ![Story mode, camera view](examples/images/story_mode_kittens_camera_view.png) |
+
+### What Story mode did with that one line
+
+The only input was **"Two kittens running in a valley with a river."** (7 words). In Story mode Claude turned it into a full
+director's script before building anything: named characters, a beginning, middle and end, the place and its landmarks, how
+every object moves, **seven camera shots with lens, position and timing**, and the lighting. That is the same kind of
+detailed script you would otherwise write by hand for a video generator, and it is saved with the job as
+[`treatment.md`](examples/story_mode_kittens_job/v1/treatment.md) and on the director sheet. The same script drives the
+Blender scene, so the camera moves in the video match it. Plain mode writes no such script: it builds only what the line says.
+
+<details>
+<summary>Read the full script Claude wrote from the one line</summary>
+
+**Story: "The Stepping Stones"**
+Two kittens live in a green valley split by a winding river: bold, orange **Ginger** and careful, grey **Smokey**. A yellow **Butterfly** drifts down the west bank and Ginger decides she must catch it. Both kittens race north along the bank after it.
+
+- **Beginning:** the kittens tumble after the butterfly through the grass.
+- **Middle:** the butterfly crosses the river. Ginger skids to a stop at the water's edge and hesitates. Smokey spots the line of stepping stones, hops across them one by one, and Ginger follows with a nervous bounding leap.
+- **End:** the butterfly lands on a pink flower beside a boulder. The kittens creep up and sit side by side, watching it. It lifts off, they chase it a little way up the slope, then sit and watch it vanish over the hills in the golden evening light.
+
+**Place and landmarks**
+- The valley floor is green, with the river running north–south in a gentle S-curve through the middle. The river is built from five slightly rotated blue slabs.
+- Domed hills (squashed spheres) close the valley on the west, east and north, leaving a gap where the river exits.
+- There are cone-and-trunk pine trees on both banks and boulders on the banks and in the water.
+- Four stepping stones cross at y≈2. The pink flower and boulder sit on the east bank at (6, 5.5).
+
+**Movement**
+- The kittens walk and hop (lift) on the stones. Ginger hesitates at the bank from t=11 to 15.
+- The butterfly flies with changing heights, lands on the flower from t=20 to 24, then climbs away.
+
+**Camera (kittens are small, so shots are close and low)**
+1. 0–5 s: low, 28–30 mm, tracking the kittens' start through the grass.
+2. 5–11 s: from the river side, 35 mm, tracking Ginger as she runs along the bank.
+3. 11–16 s: from the west bank, 45 mm, Ginger hesitating while Smokey starts across.
+4. 16–20 s: low, 26 mm, from the south, sliding along the stones as both cross.
+5. 20–24 s: 40 mm over-the-shoulder from the south-east as the kittens creep up and the butterfly lands.
+6. 24–28 s: 35 mm tracking the kittens' chase.
+7. 28–32 s: a rising pull-back, 40 mm, showing the kittens small in the big valley.
+
+**Lighting:** late-afternoon golden hour, low sun from the west, long soft shadows, warm light on the grass and cool blue water.
+
+</details>
 
 The full finished jobs, with the video (`blockout.mp4`), `scene.blend`, script, preview stills and director sheet, are in
 `examples/plain_mode_kittens_job/` and `examples/story_mode_kittens_job/`.
