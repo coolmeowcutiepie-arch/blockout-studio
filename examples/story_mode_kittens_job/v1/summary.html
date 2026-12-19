@@ -1,0 +1,877 @@
+<meta charset=utf-8><style>body{font:14px system-ui;max-width:900px;margin:20px auto;color:#222}table{border-collapse:collapse;margin:6px 0}td,th{border:1px solid #ccc;padding:3px 7px;font-size:13px}th{background:#f0f0f0}</style><h2>Director sheet - 2026-12-19_2023_two-kittens-running-in-a-valle - version 1</h2><h3>1. What you gave</h3><ul><li>Story (what you typed): two kittens running in a valley with river</li><li>Photos: none - text only</li><li>Mode: Story (Claude invented the world and story)</li></ul><h3>2. The story Claude wrote (expanded from what you typed)</h3><p>Two kittens, bold Ginger and careful Smokey, chase a yellow butterfly through a green river valley. Ginger is frightened of the water, so Smokey finds the stepping stones and shows the way, and Ginger finally bounds across. The butterfly rests on a pink flower, the kittens creep up and sit beside it, then it flies off over the valley in the golden evening light while they chase a little way and sit to watch it go.</p><h3>The director&#x27;s plan (written by Claude before any code)</h3><pre style='white-space:pre-wrap;font:13px system-ui;background:#f6f8ff;padding:8px'>## Plan
+
+**Story: &quot;The Stepping Stones&quot;**
+Two kittens live in a green valley split by a winding river: bold, orange **Ginger** and careful, grey **Smokey**. A yellow **Butterfly** drifts down the west bank and Ginger decides she must catch it. Both kittens race north along the bank after it.
+
+- **Beginning:** the kittens tumble after the butterfly through the grass.
+- **Middle:** the butterfly crosses the river. Ginger skids to a stop at the water&#x27;s edge and hesitates. Smokey spots the line of stepping stones, hops across them one by one, and Ginger follows with a nervous bounding leap.
+- **End:** the butterfly lands on a pink flower beside a boulder. The kittens creep up and sit side by side, watching it. It lifts off, they chase it a little way up the slope, then sit and watch it vanish over the hills in the golden evening light.
+
+**Place and landmarks**
+- The valley floor is green, with the river running north–south in a gentle S-curve through the middle. The river is built from five slightly rotated blue slabs.
+- Domed hills (squashed spheres) close the valley on the west, east and north, leaving a gap where the river exits.
+- There are cone-and-trunk pine trees on both banks and boulders on the banks and in the water.
+- Four stepping stones cross at y≈2. The pink flower and boulder sit on the east bank at (6, 5.5).
+
+**Movement**
+- The kittens walk and hop (lift) on the stones. Ginger hesitates at the bank from t=11 to 15.
+- The butterfly flies with changing heights, lands on the flower from t=20 to 24, then climbs away.
+
+**Camera (kittens are small, so shots are close and low)**
+1. 0–5 s: low, 28–30 mm, tracking the kittens&#x27; start through the grass.
+2. 5–11 s: from the river side, 35 mm, tracking Ginger as she runs along the bank.
+3. 11–16 s: from the west bank, 45 mm, Ginger hesitating while Smokey starts across.
+4. 16–20 s: low, 26 mm, from the south, sliding along the stones as both cross.
+5. 20–24 s: 40 mm over-the-shoulder from the south-east as the kittens creep up and the butterfly lands.
+6. 24–28 s: 35 mm tracking the kittens&#x27; chase.
+7. 28–32 s: a rising pull-back, 40 mm, showing the kittens small in the big valley.
+
+**Lighting:** late-afternoon golden hour, low sun from the west, long soft shadows, warm light on the grass and cool blue water.</pre><h3>3. What Claude understood</h3><p>Environment: 44 x 36 m, open (no walls). Frame 1280x720, 32.0 s.</p><h3>Environment and assets</h3><table><tr><th>Name</th><th>Role</th><th>Shape</th><th>Size (m)</th><th>Colour</th><th>Start (x, y, z)</th><th>Moves</th></tr><tr><td>River0</td><td>scenery</td><td>box</td><td>4.60 x 7.90 x 0.10</td><td>#3366e6</td><td>(2.5, -14.0, 0.0)</td><td>-</td></tr><tr><td>River1</td><td>scenery</td><td>box</td><td>4.60 x 7.90 x 0.10</td><td>#3366e6</td><td>(1.5, -6.0, 0.0)</td><td>-</td></tr><tr><td>River2</td><td>scenery</td><td>box</td><td>4.60 x 7.90 x 0.10</td><td>#3366e6</td><td>(0.0, 2.0, 0.0)</td><td>-</td></tr><tr><td>River3</td><td>scenery</td><td>box</td><td>4.60 x 7.90 x 0.10</td><td>#3366e6</td><td>(-1.5, 10.0, 0.0)</td><td>-</td></tr><tr><td>River4</td><td>scenery</td><td>box</td><td>4.60 x 3.90 x 0.10</td><td>#3366e6</td><td>(-0.5, 16.0, 0.0)</td><td>-</td></tr><tr><td>RiverRock1</td><td>scenery</td><td>sphere</td><td>1.00 x 1.00 x 0.60</td><td>#999999</td><td>(1.2, -6.5, 0.1)</td><td>-</td></tr><tr><td>RiverRock2</td><td>scenery</td><td>sphere</td><td>0.80 x 0.70 x 0.50</td><td>#999999</td><td>(0.2, 7.5, 0.1)</td><td>-</td></tr><tr><td>Stone0</td><td>scenery</td><td>cylinder</td><td>0.80 x 0.80 x 0.15</td><td>#999999</td><td>(-1.6, 2.0, 0.1)</td><td>-</td></tr><tr><td>Stone1</td><td>scenery</td><td>cylinder</td><td>0.80 x 0.80 x 0.15</td><td>#999999</td><td>(-0.5, 2.4, 0.1)</td><td>-</td></tr><tr><td>Stone2</td><td>scenery</td><td>cylinder</td><td>0.80 x 0.80 x 0.15</td><td>#999999</td><td>(0.7, 2.0, 0.1)</td><td>-</td></tr><tr><td>Stone3</td><td>scenery</td><td>cylinder</td><td>0.80 x 0.80 x 0.15</td><td>#999999</td><td>(1.9, 2.3, 0.1)</td><td>-</td></tr><tr><td>HillW1</td><td>scenery</td><td>cone</td><td>8.00 x 14.00 x 7.00</td><td>#33b240</td><td>(-18.0, -5.0, 0.0)</td><td>-</td></tr><tr><td>HillW2</td><td>scenery</td><td>cone</td><td>8.00 x 14.00 x 9.00</td><td>#33b240</td><td>(-18.0, 10.0, 0.0)</td><td>-</td></tr><tr><td>HillE1</td><td>scenery</td><td>cone</td><td>8.00 x 14.00 x 8.00</td><td>#33b240</td><td>(18.0, -5.0, 0.0)</td><td>-</td></tr><tr><td>HillE2</td><td>scenery</td><td>cone</td><td>8.00 x 14.00 x 10.00</td><td>#33b240</td><td>(18.0, 10.0, 0.0)</td><td>-</td></tr><tr><td>HillN1</td><td>scenery</td><td>cone</td><td>9.00 x 8.00 x 8.00</td><td>#33b240</td><td>(-9.0, 19.0, 0.0)</td><td>-</td></tr><tr><td>HillN2</td><td>scenery</td><td>cone</td><td>9.00 x 8.00 x 9.00</td><td>#33b240</td><td>(9.0, 19.0, 0.0)</td><td>-</td></tr><tr><td>HillS1</td><td>scenery</td><td>cone</td><td>12.00 x 6.00 x 5.00</td><td>#33b240</td><td>(-12.0, -18.0, 0.0)</td><td>-</td></tr><tr><td>HillS2</td><td>scenery</td><td>cone</td><td>12.00 x 6.00 x 5.00</td><td>#33b240</td><td>(12.0, -18.0, 0.0)</td><td>-</td></tr><tr><td>Trunk0</td><td>scenery</td><td>cylinder</td><td>0.40 x 0.40 x 2.00</td><td>#805433</td><td>(-9.0, -3.0, 0.0)</td><td>-</td></tr><tr><td>Pine0</td><td>scenery</td><td>cone</td><td>2.60 x 2.60 x 3.80</td><td>#33b240</td><td>(-9.0, -3.0, 2.0)</td><td>-</td></tr><tr><td>Trunk1</td><td>scenery</td><td>cylinder</td><td>0.40 x 0.40 x 2.00</td><td>#805433</td><td>(-11.0, 3.0, 0.0)</td><td>-</td></tr><tr><td>Pine1</td><td>scenery</td><td>cone</td><td>2.60 x 2.60 x 3.80</td><td>#33b240</td><td>(-11.0, 3.0, 2.0)</td><td>-</td></tr><tr><td>Trunk2</td><td>scenery</td><td>cylinder</td><td>0.40 x 0.40 x 2.00</td><td>#805433</td><td>(-8.0, 8.0, 0.0)</td><td>-</td></tr><tr><td>Pine2</td><td>scenery</td><td>cone</td><td>2.60 x 2.60 x 3.80</td><td>#33b240</td><td>(-8.0, 8.0, 2.0)</td><td>-</td></tr><tr><td>Trunk3</td><td>scenery</td><td>cylinder</td><td>0.40 x 0.40 x 2.00</td><td>#805433</td><td>(-10.0, -9.0, 0.0)</td><td>-</td></tr><tr><td>Pine3</td><td>scenery</td><td>cone</td><td>2.60 x 2.60 x 3.80</td><td>#33b240</td><td>(-10.0, -9.0, 2.0)</td><td>-</td></tr><tr><td>Trunk4</td><td>scenery</td><td>cylinder</td><td>0.40 x 0.40 x 2.00</td><td>#805433</td><td>(9.0, -6.0, 0.0)</td><td>-</td></tr><tr><td>Pine4</td><td>scenery</td><td>cone</td><td>2.60 x 2.60 x 3.80</td><td>#33b240</td><td>(9.0, -6.0, 2.0)</td><td>-</td></tr><tr><td>Trunk5</td><td>scenery</td><td>cylinder</td><td>0.40 x 0.40 x 2.00</td><td>#805433</td><td>(11.0, -1.0, 0.0)</td><td>-</td></tr><tr><td>Pine5</td><td>scenery</td><td>cone</td><td>2.60 x 2.60 x 3.80</td><td>#33b240</td><td>(11.0, -1.0, 2.0)</td><td>-</td></tr><tr><td>Trunk6</td><td>scenery</td><td>cylinder</td><td>0.40 x 0.40 x 2.00</td><td>#805433</td><td>(10.0, 12.0, 0.0)</td><td>-</td></tr><tr><td>Pine6</td><td>scenery</td><td>cone</td><td>2.60 x 2.60 x 3.80</td><td>#33b240</td><td>(10.0, 12.0, 2.0)</td><td>-</td></tr><tr><td>Trunk7</td><td>scenery</td><td>cylinder</td><td>0.40 x 0.40 x 2.00</td><td>#805433</td><td>(11.0, 5.0, 0.0)</td><td>-</td></tr><tr><td>Pine7</td><td>scenery</td><td>cone</td><td>2.60 x 2.60 x 3.80</td><td>#33b240</td><td>(11.0, 5.0, 2.0)</td><td>-</td></tr><tr><td>Trunk8</td><td>scenery</td><td>cylinder</td><td>0.40 x 0.40 x 2.00</td><td>#805433</td><td>(-6.0, 13.0, 0.0)</td><td>-</td></tr><tr><td>Pine8</td><td>scenery</td><td>cone</td><td>2.60 x 2.60 x 3.80</td><td>#33b240</td><td>(-6.0, 13.0, 2.0)</td><td>-</td></tr><tr><td>Boulder0</td><td>scenery</td><td>sphere</td><td>1.30 x 1.00 x 0.70</td><td>#999999</td><td>(-5.5, 6.5, 0.0)</td><td>-</td></tr><tr><td>Boulder1</td><td>scenery</td><td>sphere</td><td>1.17 x 0.90 x 0.63</td><td>#999999</td><td>(5.0, -3.5, 0.0)</td><td>-</td></tr><tr><td>Boulder2</td><td>scenery</td><td>sphere</td><td>0.91 x 0.70 x 0.49</td><td>#999999</td><td>(-7.0, -1.0, 0.0)</td><td>-</td></tr><tr><td>Boulder3</td><td>scenery</td><td>sphere</td><td>1.56 x 1.20 x 0.84</td><td>#999999</td><td>(7.5, 6.6, 0.0)</td><td>-</td></tr><tr><td>Boulder4</td><td>scenery</td><td>sphere</td><td>1.04 x 0.80 x 0.56</td><td>#999999</td><td>(1.6, 11.5, 0.0)</td><td>-</td></tr><tr><td>Flower</td><td>scenery</td><td>cylinder</td><td>0.05 x 0.05 x 0.50</td><td>#33b240</td><td>(6.0, 5.5, 0.0)</td><td>-</td></tr><tr><td>FlowerHead</td><td>scenery</td><td>sphere</td><td>0.22 x 0.22 x 0.12</td><td>#f280b2</td><td>(6.0, 5.5, 0.5)</td><td>-</td></tr><tr><td>Stem0</td><td>scenery</td><td>cylinder</td><td>0.04 x 0.04 x 0.30</td><td>#33b240</td><td>(-6.0, -6.0, 0.0)</td><td>-</td></tr><tr><td>Bloom0</td><td>scenery</td><td>sphere</td><td>0.15 x 0.15 x 0.10</td><td>#f2d933</td><td>(-6.0, -6.0, 0.3)</td><td>-</td></tr><tr><td>Stem1</td><td>scenery</td><td>cylinder</td><td>0.04 x 0.04 x 0.30</td><td>#33b240</td><td>(-5.0, 3.0, 0.0)</td><td>-</td></tr><tr><td>Bloom1</td><td>scenery</td><td>sphere</td><td>0.15 x 0.15 x 0.10</td><td>#d92626</td><td>(-5.0, 3.0, 0.3)</td><td>-</td></tr><tr><td>Stem2</td><td>scenery</td><td>cylinder</td><td>0.04 x 0.04 x 0.30</td><td>#33b240</td><td>(-7.5, 5.0, 0.0)</td><td>-</td></tr><tr><td>Bloom2</td><td>scenery</td><td>sphere</td><td>0.15 x 0.15 x 0.10</td><td>#f2d933</td><td>(-7.5, 5.0, 0.3)</td><td>-</td></tr><tr><td>Stem3</td><td>scenery</td><td>cylinder</td><td>0.04 x 0.04 x 0.30</td><td>#33b240</td><td>(5.5, -8.0, 0.0)</td><td>-</td></tr><tr><td>Bloom3</td><td>scenery</td><td>sphere</td><td>0.15 x 0.15 x 0.10</td><td>#d92626</td><td>(5.5, -8.0, 0.3)</td><td>-</td></tr><tr><td>Stem4</td><td>scenery</td><td>cylinder</td><td>0.04 x 0.04 x 0.30</td><td>#33b240</td><td>(8.0, 1.0, 0.0)</td><td>-</td></tr><tr><td>Bloom4</td><td>scenery</td><td>sphere</td><td>0.15 x 0.15 x 0.10</td><td>#f2d933</td><td>(8.0, 1.0, 0.3)</td><td>-</td></tr><tr><td>Stem5</td><td>scenery</td><td>cylinder</td><td>0.04 x 0.04 x 0.30</td><td>#33b240</td><td>(7.5, 9.0, 0.0)</td><td>-</td></tr><tr><td>Bloom5</td><td>scenery</td><td>sphere</td><td>0.15 x 0.15 x 0.10</td><td>#d92626</td><td>(7.5, 9.0, 0.3)</td><td>-</td></tr><tr><td>Stem6</td><td>scenery</td><td>cylinder</td><td>0.04 x 0.04 x 0.30</td><td>#33b240</td><td>(8.8, 7.5, 0.0)</td><td>-</td></tr><tr><td>Bloom6</td><td>scenery</td><td>sphere</td><td>0.15 x 0.15 x 0.10</td><td>#f2d933</td><td>(8.8, 7.5, 0.3)</td><td>-</td></tr><tr><td>Stem7</td><td>scenery</td><td>cylinder</td><td>0.04 x 0.04 x 0.30</td><td>#33b240</td><td>(-3.5, -9.0, 0.0)</td><td>-</td></tr><tr><td>Bloom7</td><td>scenery</td><td>sphere</td><td>0.15 x 0.15 x 0.10</td><td>#d92626</td><td>(-3.5, -9.0, 0.3)</td><td>-</td></tr><tr><td>Ginger</td><td>character</td><td>box</td><td>0.18 x 0.40 x 0.28</td><td>#f2801a</td><td>(-7.5, -10.0, 0.0)</td><td>yes</td></tr><tr><td>Smokey</td><td>character</td><td>box</td><td>0.18 x 0.40 x 0.28</td><td>#999999</td><td>(-8.5, -10.5, 0.0)</td><td>yes</td></tr><tr><td>Butterfly</td><td>flying</td><td>box</td><td>0.14 x 0.14 x 0.08</td><td>#f2d933</td><td>(-6.5, -8.0, 0.8)</td><td>yes</td></tr></table><h3>Assumptions Claude made</h3><ul><li>Kittens made slightly large (0.18 x 0.4 x 0.28 m) so they read on camera</li><li>River about 4.6 m wide, built from stepped slabs; stepping stones 0.8 m wide spaced about 1.1 m</li><li>Mountains are cones ringing the valley, with the river exiting north between the two north peaks</li><li>Kittens run on separate lanes so they never pass through boulders or flowers</li></ul><h3>4. Story beats</h3><table><tr><th>Time</th><th>What happens</th></tr><tr><td>0.0 s</td><td>Ginger and Smokey spot a butterfly and race north along the west bank</td></tr><tr><td>5.0 s</td><td>Ginger leads the chase through the grass, butterfly drifting ahead</td></tr><tr><td>11.0 s</td><td>Butterfly crosses the river; Ginger stops at the edge, afraid of the water</td></tr><tr><td>13.0 s</td><td>Smokey finds the stepping stones and hops across</td></tr><tr><td>16.0 s</td><td>Ginger summons courage and bounds across the stones</td></tr><tr><td>20.0 s</td><td>Butterfly lands on a pink flower; kittens creep up and sit</td></tr><tr><td>24.0 s</td><td>Butterfly lifts off; the kittens chase it north up the bank</td></tr><tr><td>29.0 s</td><td>Butterfly drifts away over the valley; the kittens sit and watch it go</td></tr></table><h3>5. Camera</h3><table><tr><th>Shot</th><th>Time</th><th>Lens</th><th>Position / movement</th><th>Looks at</th><th>Keeps in frame</th><th>Motion</th></tr><tr><td>1</td><td>0.0-5.0 s</td><td>28 mm</td><td>moves (-10.0, -14.0, 1.6) -&gt; (-9.5, -7.0, 1.0)</td><td>(-7.0, -9.5, 0.5) -&gt; (-5.5, -5.0, 0.4)</td><td>Ginger, Smokey</td><td>eased</td></tr><tr><td>2</td><td>5.0-11.0 s</td><td>35 mm</td><td>moves (-2.5, -5.0, 0.5) -&gt; (-2.0, 0.0, 0.6)</td><td>Ginger</td><td>Ginger</td><td>eased</td></tr><tr><td>3</td><td>11.0-16.0 s</td><td>35 mm</td><td>moves (-6.0, 0.5, 0.9) -&gt; (-6.0, 0.9, 0.9)</td><td>(-2.5, 2.3, 0.3) -&gt; (-1.5, 2.3, 0.3)</td><td>Ginger, Smokey</td><td>eased</td></tr><tr><td>4</td><td>16.0-20.0 s</td><td>26 mm</td><td>moves (0.5, -1.2, 0.7) -&gt; (4.2, -1.0, 0.7)</td><td>(0.0, 2.2, 0.4) -&gt; (2.8, 3.0, 0.4)</td><td>Ginger, Smokey</td><td>eased</td></tr><tr><td>5</td><td>20.0-24.0 s</td><td>40 mm</td><td>moves (11.5, 2.0, 0.8) -&gt; (11.5, 2.3, 0.7)</td><td>(5.5, 4.0, 0.4) -&gt; (5.8, 4.6, 0.4)</td><td>Ginger, Smokey</td><td>eased</td></tr><tr><td>6</td><td>24.0-28.0 s</td><td>30 mm</td><td>moves (2.6, 4.0, 0.7) -&gt; (2.6, 8.0, 0.8)</td><td>(5.6, 5.0, 0.4) -&gt; (5.4, 9.2, 0.4)</td><td>Ginger, Smokey</td><td>eased</td></tr><tr><td>7</td><td>28.0-32.0 s</td><td>35 mm</td><td>moves (5.0, 6.0, 0.6) -&gt; (5.0, 5.5, 0.9)</td><td>(5.0, 9.5, 0.6) -&gt; (4.6, 12.5, 1.5)</td><td>Ginger, Smokey</td><td>eased</td></tr></table><h3>6. Lighting (for the video prompt)</h3><p>Golden hour, late afternoon, low warm sun from the west casting long soft shadows, cool blue river, gentle hazy sky. Note: the Blender blockout itself uses one neutral studio light; this lighting is NOT in the .blend.</p><h3>7. What the code did</h3><ul><li>Round 1: 40 problem(s) found: [overlap] &#x27;River0&#x27; and &#x27;River1&#x27; are inside each other (t=0.0-32.0s); [overlap] &#x27;River1&#x27; and &#x27;River2&#x27; are inside each other (t=0.0-32.0s); [overlap] &#x27;River1&#x27; and &#x27;RiverRock1&#x27; are inside each other (t=0.0-32.0s); [overlap] &#x27;River2&#x27; and &#x27;River3&#x27; are inside each other (t=0.0-32.0s); [overlap] &#x27;River2&#x27; and &#x27;Stone0&#x27; are inside each other (t=0.0-32.0s); [overlap] &#x27;River2&#x27; and &#x27;Stone1&#x27; are inside each other (t=0.0-32.0s); [overlap] &#x27;River2&#x27; and &#x27;Stone2&#x27; are inside each other (t=0.0-32.0s); [overlap] &#x27;River2&#x27; and &#x27;Stone3&#x27; are inside each other (t=0.0-32.0s); [overlap] &#x27;River3&#x27; and &#x27;River4&#x27; are inside e</li><li>Round 2: 10 problem(s) found: [frame] shot 3: &#x27;Ginger&#x27; is outside the picture (x=-1.05 y=-0.69, must be within -1..1) (t=11.0-15.1s); [frame] shot 3: &#x27;Smokey&#x27; is outside the picture (x=-0.33 y=-1.82, must be within -1..1) (t=11.0-11.4s); [frame] shot 5: &#x27;Smokey&#x27; is hidden behind &#x27;Ginger&#x27; (t=22.1-22.4s); [frame] shot 6: &#x27;Ginger&#x27; is hidden behind &#x27;Flower&#x27; (t=24.1-24.2s); [frame] shot 6: &#x27;Ginger&#x27; is hidden behind &#x27;Boulder3&#x27; (t=25.2-27.2s); [overlap] &#x27;Boulder3&#x27; and &#x27;Ginger&#x27; are inside each other (t=25.4-27.4s); [overlap] &#x27;Boulder3&#x27; and &#x27;Smokey&#x27; are inside each other (t=25.7-26.8s); [frame] shot 6: &#x27;Smokey&#x27; is hidden behind &#x27;Bo</li><li>Round 3: 1 problem(s) found: [frame] shot 4: &#x27;Smokey&#x27; is hidden behind &#x27;Ginger&#x27; (t=19.9-20.0s)</li><li>Round 4: script ran and all logic checks passed</li><li>Round 5: script ran and all logic checks passed</li><li>Round 6: script ran and all logic checks passed</li><li>Look 1: Claude saw the render and improved the script.</li><li>Look 2: Claude saw the render and improved the script.</li><li>Look 3: Claude was happy with the render and finished.</li><li>Blender built the scene, rendered 7 preview stills and the video in 245 s.</li><li>Claude tokens used: 219,921</li></ul><h3>8. What the pipeline produced</h3><ul><li>Plan: 769 frames at 24 fps (32.0 s), 63 blocks, 7 camera shots, picture 1280x720</li><li>Blender (headless, Workbench renderer) built the floor, walls and blocks, keyframed every block and the camera on every frame, saved scene.blend with block colours and the story camera on, rendered the preview stills and the video</li><li>Files in this version: blockout.mp4, plan.json, rounds/draft_1.py, rounds/draft_2.py, rounds/draft_3.py, rounds/draft_4.py, rounds/draft_5.py, rounds/draft_6.py, scene.blend, scene.blend1, script.py, stills/frame_0061.png, stills/frame_0193.png, stills/frame_0325.png, stills/frame_0433.png, stills/frame_0529.png, stills/frame_0625.png, stills/frame_0721.png, stills/overview.png, treatment.md</li></ul><details open><summary><b>9. The script Claude wrote (final)</b></summary><pre style='background:#f6f6f6;padding:8px;overflow:auto;font-size:12px'>frame(1280, 720)
+room(44, 36, height=12, openings=[], walls=False, color=&quot;green&quot;)
+length(32)
+
+# ---------- river (stepped S-curve, slabs touch end to end without overlapping) ----------
+rv = [(2.5, -14, 7.9), (1.5, -6, 7.9), (0.0, 2, 7.9), (-1.5, 10, 7.9), (-0.5, 16, 3.9)]
+for i, (x, y, L) in enumerate(rv):
+    block(&quot;River&quot; + str(i), (4.6, L, 0.1), (x, y), color=&quot;blue&quot;, role=&quot;scenery&quot;)
+
+# river rocks (sit on the river surface)
+block(&quot;RiverRock1&quot;, (1.0, 1.0, 0.6), (1.2, -6.5), color=&quot;grey&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.1)
+block(&quot;RiverRock2&quot;, (0.8, 0.7, 0.5), (0.2, 7.5), color=&quot;grey&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.1)
+
+# stepping stones (on the river surface)
+stones = [(-1.6, 2.0), (-0.5, 2.4), (0.7, 2.0), (1.9, 2.3)]
+for i, (x, y) in enumerate(stones):
+    block(&quot;Stone&quot; + str(i), (0.8, 0.8, 0.15), (x, y), color=&quot;grey&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;, z=0.1)
+
+# ---------- mountains (cones that sit flat on the floor, ringing the valley) ----------
+hills = [(&quot;HillW1&quot;, (8, 14, 7), (-18, -5)), (&quot;HillW2&quot;, (8, 14, 9), (-18, 10)),
+         (&quot;HillE1&quot;, (8, 14, 8), (18, -5)), (&quot;HillE2&quot;, (8, 14, 10), (18, 10)),
+         (&quot;HillN1&quot;, (9, 8, 8), (-9, 19)), (&quot;HillN2&quot;, (9, 8, 9), (9, 19)),
+         (&quot;HillS1&quot;, (12, 6, 5), (-12, -18)), (&quot;HillS2&quot;, (12, 6, 5), (12, -18))]
+for n, s, p in hills:
+    block(n, s, p, color=&quot;green&quot;, shape=&quot;cone&quot;, role=&quot;scenery&quot;)
+
+# ---------- trees ----------
+trees = [(-9, -3), (-11, 3), (-8, 8), (-10, -9), (9, -6), (11, -1), (10, 12), (11, 5), (-6, 13)]
+for i, (x, y) in enumerate(trees):
+    block(&quot;Trunk&quot; + str(i), (0.4, 0.4, 2.0), (x, y), color=&quot;brown&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;)
+    block(&quot;Pine&quot; + str(i), (2.6, 2.6, 3.8), (x, y), color=&quot;green&quot;, shape=&quot;cone&quot;, role=&quot;scenery&quot;, z=2.0)
+
+# ---------- boulders on banks ----------
+rocks = [(-5.5, 6.5, 1.0), (5.0, -3.5, 0.9), (-7, -1, 0.7), (7.5, 6.6, 1.2), (1.6, 11.5, 0.8)]
+for i, (x, y, s) in enumerate(rocks):
+    block(&quot;Boulder&quot; + str(i), (s * 1.3, s, s * 0.7), (x, y), color=&quot;grey&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;)
+
+# ---------- flowers ----------
+block(&quot;Flower&quot;, (0.05, 0.05, 0.5), (6, 5.5), color=&quot;green&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;)
+block(&quot;FlowerHead&quot;, (0.22, 0.22, 0.12), (6, 5.5), color=&quot;pink&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.5)
+extra = [(-6, -6), (-5, 3), (-7.5, 5), (5.5, -8), (8, 1), (7.5, 9), (8.8, 7.5), (-3.5, -9)]
+for i, (x, y) in enumerate(extra):
+    block(&quot;Stem&quot; + str(i), (0.04, 0.04, 0.3), (x, y), color=&quot;green&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;)
+    block(&quot;Bloom&quot; + str(i), (0.15, 0.15, 0.1), (x, y), color=&quot;yellow&quot; if i % 2 == 0 else &quot;red&quot;,
+          shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.3)
+
+# ---------- characters ----------
+block(&quot;Ginger&quot;, (0.18, 0.4, 0.28), (-7.5, -10), color=&quot;orange&quot;, role=&quot;character&quot;)
+block(&quot;Smokey&quot;, (0.18, 0.4, 0.28), (-8.5, -10.5), color=&quot;grey&quot;, role=&quot;character&quot;)
+block(&quot;Butterfly&quot;, (0.14, 0.14, 0.08), (-6.5, -8), color=&quot;yellow&quot;, role=&quot;flying&quot;, z=0.8)
+
+# Butterfly: crosses the river, rests on the flower (20-24), then drifts north and up
+walk(&quot;Butterfly&quot;, [(0, -6.5, -8), (3, -5.5, -4.5), (6, -4.5, -1.5), (9, -3.5, 1.5), (12, -1, 3.2),
+                   (15, 2, 4), (18, 5, 4.8), (20, 6, 5.5), (24, 6, 5.5), (26, 6.5, 7.6),
+                   (29, 5.5, 11.5), (32, 2.5, 15.5)])
+lift(&quot;Butterfly&quot;, [(0, 0.8), (3, 1.4), (6, 0.9), (9, 1.5), (12, 1.2), (15, 1.6), (18, 1.0),
+                   (20, 0.65), (24, 0.65), (26, 1.6), (29, 2.5), (32, 4.5)])
+
+# Ginger: bold, hesitates at the river, then leaps across, then chases up the bank
+walk(&quot;Ginger&quot;, [(0, -7.5, -10), (3, -6.5, -7), (6, -5.5, -4), (9, -4.5, -1), (11, -3.6, 2.2),
+                (15, -3.4, 2.3), (16, -1.6, 2.0), (17, -0.5, 2.4), (18, 0.7, 2.0), (19, 1.9, 2.3),
+                (20, 3.2, 3.0), (21, 4.5, 3.3), (22, 5.7, 3.5), (23, 6.6, 3.7), (24, 6.6, 3.7),
+                (25, 5.6, 4.5), (26, 5.3, 6.0), (27, 5.3, 7.4), (29, 5.4, 9.5), (31, 5.4, 11.2),
+                (32, 5.4, 11.2)])
+lift(&quot;Ginger&quot;, [(15, 0), (15.6, 0.45), (16, 0.25), (16.5, 0.25), (17, 0.25), (17.5, 0.25), (18, 0.25),
+                (18.6, 0.25), (19, 0.25), (19.6, 0.5), (20, 0)])
+
+# Smokey: careful, hops stone to stone, then creeps up the north lane
+walk(&quot;Smokey&quot;, [(0, -8.5, -10.5), (3, -7.5, -7.5), (6, -6.5, -4.5), (9, -5.5, -1.5), (11.5, -3.6, 1.6),
+                (13, -2.8, 2.0), (14, -1.6, 2.0), (15, -0.5, 2.4), (16, 0.7, 2.0), (17, 1.9, 2.3),
+                (18, 3.0, 2.8), (20, 3.6, 3.9), (21, 4.2, 4.4), (22, 4.8, 5.0), (23, 5.0, 5.2),
+                (24, 5.0, 5.2), (25, 4.7, 6.4), (27, 4.7, 8.3), (29, 4.7, 10.0), (31, 4.7, 11.3),
+                (32, 4.7, 11.3)])
+lift(&quot;Smokey&quot;, [(13, 0), (13.5, 0.5), (14, 0.25), (14.5, 0.5), (15, 0.25), (15.5, 0.5), (16, 0.25),
+                (16.5, 0.5), (17, 0.25), (17.5, 0.4), (18, 0)])
+
+face(&quot;Ginger&quot;, 23.8, &quot;Flower&quot;)
+face(&quot;Smokey&quot;, 23.8, &quot;Flower&quot;)
+face(&quot;Ginger&quot;, 32, &quot;Butterfly&quot;)
+face(&quot;Smokey&quot;, 32, &quot;Butterfly&quot;)
+
+# ---------- camera ----------
+# 1: low in the grass, kittens set off
+shot(0, 5, (-10, -14, 1.6), (-7, -9.5, 0.5), lens=28, pos_end=(-9.5, -7, 1.0),
+     look_at_end=(-5.5, -5, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 2: tracking Ginger along the bank
+shot(5, 11, (-2.5, -5, 0.5), &quot;Ginger&quot;, lens=35, pos_end=(-2.0, 0, 0.6), keep_in_frame=[&quot;Ginger&quot;])
+# 3: west bank, wider and further back so both kittens stay in frame
+shot(11, 16, (-6.0, 0.5, 0.9), (-2.5, 2.3, 0.3), lens=35, pos_end=(-6.0, 0.9, 0.9),
+     look_at_end=(-1.5, 2.3, 0.3), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 4: low from the south, sliding east along the bank so the kittens stay separated on the stones
+shot(16, 20, (0.5, -1.2, 0.7), (0, 2.2, 0.4), lens=26, pos_end=(4.2, -1.0, 0.7),
+     look_at_end=(2.8, 3.0, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 5: from the east bank, kittens creep toward the flower on separate lanes
+shot(20, 24, (11.5, 2.0, 0.8), (5.5, 4.0, 0.4), lens=40, pos_end=(11.5, 2.3, 0.7),
+     look_at_end=(5.8, 4.6, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 6: tracking from the west bank as they chase the butterfly north
+shot(24, 28, (2.6, 4.0, 0.7), (5.6, 5.0, 0.4), lens=30, pos_end=(2.6, 8.0, 0.8),
+     look_at_end=(5.4, 9.2, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 7: low behind the kittens (between their lanes), easing back; gaze stays near the grass
+#    so the kittens stay in frame while the butterfly climbs into the sky above them
+shot(28, 32, (5.05, 6.0, 0.6), (5.0, 9.5, 0.6), lens=35, pos_end=(5.05, 5.5, 0.9),
+     look_at_end=(4.6, 12.5, 1.5), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+
+notes(beats=[(0, &quot;Ginger and Smokey spot a butterfly and race north along the west bank&quot;),
+             (5, &quot;Ginger leads the chase through the grass, butterfly drifting ahead&quot;),
+             (11, &quot;Butterfly crosses the river; Ginger stops at the edge, afraid of the water&quot;),
+             (13, &quot;Smokey finds the stepping stones and hops across&quot;),
+             (16, &quot;Ginger summons courage and bounds across the stones&quot;),
+             (20, &quot;Butterfly lands on a pink flower; kittens creep up and sit&quot;),
+             (24, &quot;Butterfly lifts off; the kittens chase it north up the bank&quot;),
+             (29, &quot;Butterfly drifts away over the valley; the kittens sit and watch it go&quot;)],
+      lighting=&quot;Golden hour, late afternoon, low warm sun from the west casting long soft shadows, cool blue river, gentle hazy sky.&quot;,
+      assumptions=[&quot;Kittens made slightly large (0.18 x 0.4 x 0.28 m) so they read on camera&quot;,
+                   &quot;River about 4.6 m wide, built from stepped slabs; stepping stones 0.8 m wide spaced about 1.1 m&quot;,
+                   &quot;Mountains are cones ringing the valley, with the river exiting north between the two north peaks&quot;,
+                   &quot;Kittens run on separate lanes so they never pass through boulders or flowers&quot;],
+      story=&quot;Two kittens, bold Ginger and careful Smokey, chase a yellow butterfly through a green river valley. Ginger is frightened of the water, so Smokey finds the stepping stones and shows the way, and Ginger finally bounds across. The butterfly rests on a pink flower, the kittens creep up and sit beside it, then it flies off over the valley in the golden evening light while they chase a little way and sit to watch it go.&quot;)</pre></details><details><summary><b>10. What was sent to Claude</b></summary><pre style='background:#f6f6f6;padding:8px;overflow:auto;font-size:12px'>ENVIRONMENT PHOTOS (0):
+ASSET PHOTOS (0). The block name must be the asset name given:
+STORY:
+two kittens running in a valley with river
+
+(plus the standing instructions and the list of stage functions: see SYSTEM in agent.py and API_DOC in stage.py)</pre></details><details><summary><b>Draft 1 (round 1): 40 problem(s) found</b></summary><pre style='background:#f6f6f6;padding:8px;overflow:auto;font-size:12px'># Problems found with this draft:
+# - [overlap] &#x27;River0&#x27; and &#x27;River1&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;River1&#x27; and &#x27;River2&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;River1&#x27; and &#x27;RiverRock1&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;River2&#x27; and &#x27;River3&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;River2&#x27; and &#x27;Stone0&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;River2&#x27; and &#x27;Stone1&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;River2&#x27; and &#x27;Stone2&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;River2&#x27; and &#x27;Stone3&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;River3&#x27; and &#x27;River4&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;River3&#x27; and &#x27;RiverRock2&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;River3&#x27; and &#x27;Stem6&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;River4&#x27; and &#x27;HillN1&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;HillW1&#x27; and &#x27;Pine3&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;HillW2&#x27; and &#x27;HillN1&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;HillE1&#x27; and &#x27;HillE2&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;HillE1&#x27; and &#x27;Trunk7&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;HillE1&#x27; and &#x27;Pine7&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;HillE2&#x27; and &#x27;HillN2&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;HillN1&#x27; and &#x27;Trunk8&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;HillN1&#x27; and &#x27;Pine8&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;HillN2&#x27; and &#x27;Pine6&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;Trunk0&#x27; and &#x27;Pine0&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;Trunk1&#x27; and &#x27;Pine1&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;Trunk2&#x27; and &#x27;Pine2&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;Trunk3&#x27; and &#x27;Pine3&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;Trunk4&#x27; and &#x27;Pine4&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;Trunk5&#x27; and &#x27;Pine5&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;Trunk6&#x27; and &#x27;Pine6&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;Trunk7&#x27; and &#x27;Pine7&#x27; are inside each other (t=0.0-32.0s)
+# - [overlap] &#x27;Trunk8&#x27; and &#x27;Pine8&#x27; are inside each other (t=0.0-32.0s)
+# - [floor] &#x27;HillW1&#x27; is sunk 4.00 m below the floor (t=0.0-32.0s)
+# - [floor] &#x27;HillW2&#x27; is sunk 5.00 m below the floor (t=0.0-32.0s)
+# - [floor] &#x27;HillE1&#x27; is sunk 4.50 m below the floor (t=0.0-32.0s)
+# - [floor] &#x27;HillE2&#x27; is sunk 5.50 m below the floor (t=0.0-32.0s)
+# - [floor] &#x27;HillN1&#x27; is sunk 4.50 m below the floor (t=0.0-32.0s)
+# - [floor] &#x27;HillN2&#x27; is sunk 5.00 m below the floor (t=0.0-32.0s)
+# - [floor] &#x27;HillS1&#x27; is sunk 2.50 m below the floor (t=0.0-32.0s)
+# - [floor] &#x27;HillS2&#x27; is sunk 2.50 m below the floor (t=0.0-32.0s)
+# - [floor] &#x27;Pine0&#x27; floats 2.00 m above the floor with nothing under it (t=0.0-32.0s)
+# - [floor] &#x27;Pine1&#x27; floats 2.00 m above the floor with nothing under it (t=0.0-32.0s)
+
+frame(1280, 720)
+room(44, 36, height=12, openings=[], walls=False, color=&quot;green&quot;)
+length(32)
+
+# ---------- river (gentle S-curve) ----------
+rv = [(2.5, -16, 10), (1.0, -8, 9), (0.0, 0, 1), (0.8, 8, 3), (-1.0, 16, 12)]
+for i, (x, y, h) in enumerate(rv):
+    block(&quot;River&quot; + str(i), (4.6, 10, 0.1), (x, y), color=&quot;blue&quot;, role=&quot;scenery&quot;, heading=h)
+
+# river rocks
+block(&quot;RiverRock1&quot;, (1.0, 1.0, 0.6), (1.2, -6.5), color=&quot;grey&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;)
+block(&quot;RiverRock2&quot;, (0.8, 0.7, 0.5), (0.2, 7.0), color=&quot;grey&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;)
+
+# stepping stones
+stones = [(-1.6, 2.0), (-0.5, 2.4), (0.7, 2.0), (1.9, 2.3)]
+for i, (x, y) in enumerate(stones):
+    block(&quot;Stone&quot; + str(i), (0.8, 0.8, 0.15), (x, y), color=&quot;grey&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;)
+
+# ---------- hills ----------
+hills = [(&quot;HillW1&quot;, (14, 16, 8), (-20, -5), -4), (&quot;HillW2&quot;, (12, 14, 10), (-19, 10), -5),
+         (&quot;HillE1&quot;, (14, 18, 9), (20, 0), -4.5), (&quot;HillE2&quot;, (12, 14, 11), (19, 14), -5.5),
+         (&quot;HillN1&quot;, (16, 8, 9), (-11, 17), -4.5), (&quot;HillN2&quot;, (16, 8, 10), (11, 17), -5),
+         (&quot;HillS1&quot;, (14, 6, 5), (-14, -18), -2.5), (&quot;HillS2&quot;, (14, 6, 5), (14, -18), -2.5)]
+for n, s, p, z in hills:
+    block(n, s, p, color=&quot;green&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=z)
+
+# ---------- trees ----------
+trees = [(-9, -3), (-11, 3), (-8, 8), (-12, -9), (9, -6), (11, -1), (10, 12), (13, 5), (-6, 13)]
+for i, (x, y) in enumerate(trees):
+    block(&quot;Trunk&quot; + str(i), (0.4, 0.4, 2.5), (x, y), color=&quot;brown&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;)
+    block(&quot;Pine&quot; + str(i), (2.6, 2.6, 3.8), (x, y), color=&quot;green&quot;, shape=&quot;cone&quot;, role=&quot;scenery&quot;, z=2.0)
+
+# ---------- boulders on banks ----------
+rocks = [(-4.5, 6.5, 1.0), (4.8, -3.5, 0.9), (-7, -1, 0.7), (7.5, 6.6, 1.2), (3.6, 10, 0.8)]
+for i, (x, y, s) in enumerate(rocks):
+    block(&quot;Boulder&quot; + str(i), (s * 1.3, s, s * 0.7), (x, y), color=&quot;grey&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;)
+
+# ---------- flowers ----------
+block(&quot;Flower&quot;, (0.05, 0.05, 0.5), (6, 5.5), color=&quot;green&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;)
+block(&quot;FlowerHead&quot;, (0.22, 0.22, 0.12), (6, 5.5), color=&quot;pink&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.5)
+extra = [(-6, -6), (-5, 3), (-7.5, 5), (4, -8), (8, 1), (7.5, 9), (2.5, 6.5), (-3.5, -9)]
+for i, (x, y) in enumerate(extra):
+    block(&quot;Stem&quot; + str(i), (0.04, 0.04, 0.3), (x, y), color=&quot;green&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;)
+    block(&quot;Bloom&quot; + str(i), (0.15, 0.15, 0.1), (x, y), color=&quot;yellow&quot; if i % 2 == 0 else &quot;red&quot;,
+          shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.3)
+
+# ---------- characters ----------
+block(&quot;Ginger&quot;, (0.18, 0.4, 0.28), (-7.5, -10), color=&quot;orange&quot;, role=&quot;character&quot;)
+block(&quot;Smokey&quot;, (0.18, 0.4, 0.28), (-8.5, -10.5), color=&quot;grey&quot;, role=&quot;character&quot;)
+block(&quot;Butterfly&quot;, (0.14, 0.14, 0.08), (-6.5, -8), color=&quot;yellow&quot;, role=&quot;flying&quot;, z=0.8)
+
+# Butterfly
+walk(&quot;Butterfly&quot;, [(0, -6.5, -8), (3, -5.5, -4.5), (6, -4.5, -1.5), (9, -3.5, 1.5), (12, -1, 3.2),
+                   (15, 2, 4), (18, 5, 4.8), (20, 6, 5.5), (24, 6, 5.5), (26, 7.5, 8),
+                   (29, 11, 11), (32, 14, 15)])
+lift(&quot;Butterfly&quot;, [(0, 0.8), (3, 1.4), (6, 0.9), (9, 1.5), (12, 1.2), (15, 1.6), (18, 1.0),
+                   (20, 0.65), (24, 0.65), (26, 1.5), (29, 4), (32, 6)])
+
+# Ginger: bold, hesitates at the river, then leaps across
+walk(&quot;Ginger&quot;, [(0, -7.5, -10), (3, -6.5, -7), (6, -5.5, -4), (9, -4.5, -1), (11, -3.6, 2.2),
+                (15, -3.4, 2.3), (16, -1.6, 2.0), (17, -0.5, 2.4), (18, 0.7, 2.0), (19, 1.9, 2.3),
+                (20, 3.2, 3.0), (23, 6.8, 4.7), (24, 6.8, 4.7), (26, 7.5, 6.3), (29, 9.5, 8.5), (32, 9.5, 8.5)])
+lift(&quot;Ginger&quot;, [(15, 0), (15.6, 0.45), (16, 0.15), (16.5, 0.15), (17, 0.15), (17.5, 0.15), (18, 0.15),
+                (18.6, 0.15), (19, 0.15), (19.6, 0.4), (20, 0)])
+
+# Smokey: careful, hops stone to stone
+walk(&quot;Smokey&quot;, [(0, -8.5, -10.5), (3, -7.5, -7.5), (6, -6.5, -4.5), (9, -5.5, -1.5), (11.5, -3.6, 1.6),
+                (13, -2.8, 2.0), (14, -1.6, 2.0), (15, -0.5, 2.4), (16, 0.7, 2.0), (17, 1.9, 2.3),
+                (18, 3, 2.8), (22, 5.2, 4.7), (24, 5.2, 4.7), (26, 6.8, 6.8), (29, 8.5, 9), (32, 8.5, 9)])
+lift(&quot;Smokey&quot;, [(13, 0), (13.5, 0.4), (14, 0.15), (14.5, 0.4), (15, 0.15), (15.5, 0.4), (16, 0.15),
+                (16.5, 0.4), (17, 0.15), (17.5, 0.3), (18, 0)])
+
+face(&quot;Ginger&quot;, 23.8, &quot;Flower&quot;)
+face(&quot;Smokey&quot;, 23.8, &quot;Flower&quot;)
+face(&quot;Ginger&quot;, 32, &quot;Butterfly&quot;)
+face(&quot;Smokey&quot;, 32, &quot;Butterfly&quot;)
+
+# ---------- camera ----------
+shot(0, 5, (-10, -14, 1.6), (-7, -9.5, 0.5), lens=28, pos_end=(-9.5, -7, 1.0),
+     look_at_end=(-5.5, -5, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+shot(5, 11, (-2.5, -5, 0.5), &quot;Ginger&quot;, lens=35, pos_end=(-2.0, 0, 0.6), keep_in_frame=[&quot;Ginger&quot;])
+shot(11, 16, (-4.8, 0.2, 0.8), (-2, 2.2, 0.3), lens=45, pos_end=(-4.6, 0.3, 0.8),
+     look_at_end=(-1.5, 2.2, 0.3), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+shot(16, 20, (0.5, -1.2, 0.7), (0, 2.2, 0.4), lens=26, pos_end=(1.8, -1.0, 0.7),
+     look_at_end=(2, 2.5, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+shot(20, 24, (8.5, 2.5, 0.8), (5, 4, 0.4), lens=40, pos_end=(8.5, 2.8, 0.7),
+     look_at_end=(6, 5, 0.5), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+shot(24, 28, (3, 8, 0.7), &quot;Smokey&quot;, lens=35, pos_end=(5, 9, 1.0), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+shot(28, 32, (6.5, 5.5, 0.5), (9, 8.8, 0.8), lens=40, pos_end=(3, 1, 3.5), look_at_end=(11, 10, 2.5))
+
+notes(beats=[(0, &quot;Ginger and Smokey spot a butterfly and race north along the west bank&quot;),
+             (5, &quot;Ginger leads the chase through the grass, butterfly drifting ahead&quot;),
+             (11, &quot;Butterfly crosses the river; Ginger stops at the edge, afraid of the water&quot;),
+             (13, &quot;Smokey finds the stepping stones and hops across&quot;),
+             (16, &quot;Ginger summons courage and bounds across the stones&quot;),
+             (20, &quot;Butterfly lands on a pink flower; kittens creep up and sit&quot;),
+             (24, &quot;Butterfly lifts off; the kittens chase it up the slope&quot;),
+             (29, &quot;Butterfly soars over the hills; the kittens sit and watch it go&quot;)],
+      lighting=&quot;Golden hour, late afternoon, low warm sun from the west casting long soft shadows, cool blue river, gentle hazy sky.&quot;,
+      assumptions=[&quot;Kittens made slightly large (0.18 x 0.4 x 0.28 m) so they read on camera&quot;,
+                   &quot;River about 4.6 m wide, stepping stones 0.8 m wide spaced about 1.1 m&quot;,
+                   &quot;Hills are domed spheres around the valley with the river exiting north&quot;],
+      story=&quot;Two kittens, bold Ginger and careful Smokey, chase a yellow butterfly through a green river valley. Ginger is frightened of the water, so Smokey finds the stepping stones and shows the way, and Ginger finally bounds across. The butterfly rests on a pink flower, the kittens creep up and sit beside it, then it flies off over the hills in the golden evening light while they watch it go.&quot;)</pre></details><details><summary><b>Draft 2 (round 2): 10 problem(s) found</b></summary><pre style='background:#f6f6f6;padding:8px;overflow:auto;font-size:12px'># Problems found with this draft:
+# - [frame] shot 3: &#x27;Ginger&#x27; is outside the picture (x=-1.05 y=-0.69, must be within -1..1) (t=11.0-15.1s)
+# - [frame] shot 3: &#x27;Smokey&#x27; is outside the picture (x=-0.33 y=-1.82, must be within -1..1) (t=11.0-11.4s)
+# - [frame] shot 5: &#x27;Smokey&#x27; is hidden behind &#x27;Ginger&#x27; (t=22.1-22.4s)
+# - [frame] shot 6: &#x27;Ginger&#x27; is hidden behind &#x27;Flower&#x27; (t=24.1-24.2s)
+# - [frame] shot 6: &#x27;Ginger&#x27; is hidden behind &#x27;Boulder3&#x27; (t=25.2-27.2s)
+# - [overlap] &#x27;Boulder3&#x27; and &#x27;Ginger&#x27; are inside each other (t=25.4-27.4s)
+# - [overlap] &#x27;Boulder3&#x27; and &#x27;Smokey&#x27; are inside each other (t=25.7-26.8s)
+# - [frame] shot 6: &#x27;Smokey&#x27; is hidden behind &#x27;Boulder3&#x27; (t=25.9-26.5s)
+# - [overlap] &#x27;Pine6&#x27; and &#x27;Butterfly&#x27; are inside each other (t=28.7-29.3s)
+# - [overlap] &#x27;HillE2&#x27; and &#x27;Butterfly&#x27; are inside each other (t=32.0-32.0s)
+
+frame(1280, 720)
+room(44, 36, height=12, openings=[], walls=False, color=&quot;green&quot;)
+length(32)
+
+# ---------- river (stepped S-curve, slabs touch end to end without overlapping) ----------
+rv = [(2.5, -14, 7.9), (1.5, -6, 7.9), (0.0, 2, 7.9), (-1.5, 10, 7.9), (-0.5, 16, 3.9)]
+for i, (x, y, L) in enumerate(rv):
+    block(&quot;River&quot; + str(i), (4.6, L, 0.1), (x, y), color=&quot;blue&quot;, role=&quot;scenery&quot;)
+
+# river rocks (sit on the river surface)
+block(&quot;RiverRock1&quot;, (1.0, 1.0, 0.6), (1.2, -6.5), color=&quot;grey&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.1)
+block(&quot;RiverRock2&quot;, (0.8, 0.7, 0.5), (0.2, 7.5), color=&quot;grey&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.1)
+
+# stepping stones (on the river surface)
+stones = [(-1.6, 2.0), (-0.5, 2.4), (0.7, 2.0), (1.9, 2.3)]
+for i, (x, y) in enumerate(stones):
+    block(&quot;Stone&quot; + str(i), (0.8, 0.8, 0.15), (x, y), color=&quot;grey&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;, z=0.1)
+
+# ---------- hills (spaced apart, sitting on the floor) ----------
+hills = [(&quot;HillW1&quot;, (8, 14, 8), (-18, -5)), (&quot;HillW2&quot;, (8, 14, 10), (-18, 10)),
+         (&quot;HillE1&quot;, (8, 14, 9), (18, -5)), (&quot;HillE2&quot;, (8, 14, 11), (18, 10)),
+         (&quot;HillN1&quot;, (9, 8, 9), (-9, 19)), (&quot;HillN2&quot;, (9, 8, 10), (9, 19)),
+         (&quot;HillS1&quot;, (12, 6, 5), (-12, -18)), (&quot;HillS2&quot;, (12, 6, 5), (12, -18))]
+for n, s, p in hills:
+    block(n, s, p, color=&quot;green&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;)
+
+# ---------- trees ----------
+trees = [(-9, -3), (-11, 3), (-8, 8), (-10, -9), (9, -6), (11, -1), (10, 12), (11, 5), (-6, 13)]
+for i, (x, y) in enumerate(trees):
+    block(&quot;Trunk&quot; + str(i), (0.4, 0.4, 2.0), (x, y), color=&quot;brown&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;)
+    block(&quot;Pine&quot; + str(i), (2.6, 2.6, 3.8), (x, y), color=&quot;green&quot;, shape=&quot;cone&quot;, role=&quot;scenery&quot;, z=2.0)
+
+# ---------- boulders on banks ----------
+rocks = [(-5.5, 6.5, 1.0), (5.0, -3.5, 0.9), (-7, -1, 0.7), (7.5, 6.6, 1.2), (3.6, 10, 0.8)]
+for i, (x, y, s) in enumerate(rocks):
+    block(&quot;Boulder&quot; + str(i), (s * 1.3, s, s * 0.7), (x, y), color=&quot;grey&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;)
+
+# ---------- flowers ----------
+block(&quot;Flower&quot;, (0.05, 0.05, 0.5), (6, 5.5), color=&quot;green&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;)
+block(&quot;FlowerHead&quot;, (0.22, 0.22, 0.12), (6, 5.5), color=&quot;pink&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.5)
+extra = [(-6, -6), (-5, 3), (-7.5, 5), (5.5, -8), (8, 1), (7.5, 9), (3.2, 7), (-3.5, -9)]
+for i, (x, y) in enumerate(extra):
+    block(&quot;Stem&quot; + str(i), (0.04, 0.04, 0.3), (x, y), color=&quot;green&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;)
+    block(&quot;Bloom&quot; + str(i), (0.15, 0.15, 0.1), (x, y), color=&quot;yellow&quot; if i % 2 == 0 else &quot;red&quot;,
+          shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.3)
+
+# ---------- characters ----------
+block(&quot;Ginger&quot;, (0.18, 0.4, 0.28), (-7.5, -10), color=&quot;orange&quot;, role=&quot;character&quot;)
+block(&quot;Smokey&quot;, (0.18, 0.4, 0.28), (-8.5, -10.5), color=&quot;grey&quot;, role=&quot;character&quot;)
+block(&quot;Butterfly&quot;, (0.14, 0.14, 0.08), (-6.5, -8), color=&quot;yellow&quot;, role=&quot;flying&quot;, z=0.8)
+
+# Butterfly
+walk(&quot;Butterfly&quot;, [(0, -6.5, -8), (3, -5.5, -4.5), (6, -4.5, -1.5), (9, -3.5, 1.5), (12, -1, 3.2),
+                   (15, 2, 4), (18, 5, 4.8), (20, 6, 5.5), (24, 6, 5.5), (26, 7.5, 8),
+                   (29, 11, 11), (32, 14, 15)])
+lift(&quot;Butterfly&quot;, [(0, 0.8), (3, 1.4), (6, 0.9), (9, 1.5), (12, 1.2), (15, 1.6), (18, 1.0),
+                   (20, 0.65), (24, 0.65), (26, 1.5), (29, 4), (32, 6)])
+
+# Ginger: bold, hesitates at the river, then leaps across
+walk(&quot;Ginger&quot;, [(0, -7.5, -10), (3, -6.5, -7), (6, -5.5, -4), (9, -4.5, -1), (11, -3.6, 2.2),
+                (15, -3.4, 2.3), (16, -1.6, 2.0), (17, -0.5, 2.4), (18, 0.7, 2.0), (19, 1.9, 2.3),
+                (20, 3.2, 3.0), (23, 6.8, 4.7), (24, 6.8, 4.7), (26, 7.5, 6.3), (29, 9.5, 8.5), (32, 9.5, 8.5)])
+lift(&quot;Ginger&quot;, [(15, 0), (15.6, 0.45), (16, 0.25), (16.5, 0.25), (17, 0.25), (17.5, 0.25), (18, 0.25),
+                (18.6, 0.25), (19, 0.25), (19.6, 0.5), (20, 0)])
+
+# Smokey: careful, hops stone to stone
+walk(&quot;Smokey&quot;, [(0, -8.5, -10.5), (3, -7.5, -7.5), (6, -6.5, -4.5), (9, -5.5, -1.5), (11.5, -3.6, 1.6),
+                (13, -2.8, 2.0), (14, -1.6, 2.0), (15, -0.5, 2.4), (16, 0.7, 2.0), (17, 1.9, 2.3),
+                (18, 3, 2.8), (22, 5.2, 4.7), (24, 5.2, 4.7), (26, 6.8, 6.8), (29, 8.5, 9), (32, 8.5, 9)])
+lift(&quot;Smokey&quot;, [(13, 0), (13.5, 0.5), (14, 0.25), (14.5, 0.5), (15, 0.25), (15.5, 0.5), (16, 0.25),
+                (16.5, 0.5), (17, 0.25), (17.5, 0.4), (18, 0)])
+
+face(&quot;Ginger&quot;, 23.8, &quot;Flower&quot;)
+face(&quot;Smokey&quot;, 23.8, &quot;Flower&quot;)
+face(&quot;Ginger&quot;, 32, &quot;Butterfly&quot;)
+face(&quot;Smokey&quot;, 32, &quot;Butterfly&quot;)
+
+# ---------- camera ----------
+shot(0, 5, (-10, -14, 1.6), (-7, -9.5, 0.5), lens=28, pos_end=(-9.5, -7, 1.0),
+     look_at_end=(-5.5, -5, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+shot(5, 11, (-2.5, -5, 0.5), &quot;Ginger&quot;, lens=35, pos_end=(-2.0, 0, 0.6), keep_in_frame=[&quot;Ginger&quot;])
+shot(11, 16, (-4.8, 0.2, 0.8), (-2, 2.2, 0.3), lens=45, pos_end=(-4.6, 0.3, 0.8),
+     look_at_end=(-1.5, 2.2, 0.3), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+shot(16, 20, (0.5, -1.2, 0.7), (0, 2.2, 0.4), lens=26, pos_end=(1.8, -1.0, 0.7),
+     look_at_end=(2, 2.5, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+shot(20, 24, (8.5, 2.5, 0.8), (5, 4, 0.4), lens=40, pos_end=(8.5, 2.8, 0.7),
+     look_at_end=(6, 5, 0.5), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+shot(24, 28, (3, 8, 0.7), &quot;Smokey&quot;, lens=35, pos_end=(5, 9, 1.0), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+shot(28, 32, (6.5, 5.5, 0.5), (9, 8.8, 0.8), lens=40, pos_end=(3, 1, 3.5), look_at_end=(11, 10, 2.5))
+
+notes(beats=[(0, &quot;Ginger and Smokey spot a butterfly and race north along the west bank&quot;),
+             (5, &quot;Ginger leads the chase through the grass, butterfly drifting ahead&quot;),
+             (11, &quot;Butterfly crosses the river; Ginger stops at the edge, afraid of the water&quot;),
+             (13, &quot;Smokey finds the stepping stones and hops across&quot;),
+             (16, &quot;Ginger summons courage and bounds across the stones&quot;),
+             (20, &quot;Butterfly lands on a pink flower; kittens creep up and sit&quot;),
+             (24, &quot;Butterfly lifts off; the kittens chase it up the slope&quot;),
+             (29, &quot;Butterfly soars over the hills; the kittens sit and watch it go&quot;)],
+      lighting=&quot;Golden hour, late afternoon, low warm sun from the west casting long soft shadows, cool blue river, gentle hazy sky.&quot;,
+      assumptions=[&quot;Kittens made slightly large (0.18 x 0.4 x 0.28 m) so they read on camera&quot;,
+                   &quot;River about 4.6 m wide, built from stepped slabs; stepping stones 0.8 m wide spaced about 1.1 m&quot;,
+                   &quot;Hills are domed spheres around the valley with the river exiting north between the two north hills&quot;],
+      story=&quot;Two kittens, bold Ginger and careful Smokey, chase a yellow butterfly through a green river valley. Ginger is frightened of the water, so Smokey finds the stepping stones and shows the way, and Ginger finally bounds across. The butterfly rests on a pink flower, the kittens creep up and sit beside it, then it flies off over the hills in the golden evening light while they watch it go.&quot;)</pre></details><details><summary><b>Draft 3 (round 3): 1 problem(s) found</b></summary><pre style='background:#f6f6f6;padding:8px;overflow:auto;font-size:12px'># Problems found with this draft:
+# - [frame] shot 4: &#x27;Smokey&#x27; is hidden behind &#x27;Ginger&#x27; (t=19.9-20.0s)
+
+frame(1280, 720)
+room(44, 36, height=12, openings=[], walls=False, color=&quot;green&quot;)
+length(32)
+
+# ---------- river (stepped S-curve, slabs touch end to end without overlapping) ----------
+rv = [(2.5, -14, 7.9), (1.5, -6, 7.9), (0.0, 2, 7.9), (-1.5, 10, 7.9), (-0.5, 16, 3.9)]
+for i, (x, y, L) in enumerate(rv):
+    block(&quot;River&quot; + str(i), (4.6, L, 0.1), (x, y), color=&quot;blue&quot;, role=&quot;scenery&quot;)
+
+# river rocks (sit on the river surface)
+block(&quot;RiverRock1&quot;, (1.0, 1.0, 0.6), (1.2, -6.5), color=&quot;grey&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.1)
+block(&quot;RiverRock2&quot;, (0.8, 0.7, 0.5), (0.2, 7.5), color=&quot;grey&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.1)
+
+# stepping stones (on the river surface)
+stones = [(-1.6, 2.0), (-0.5, 2.4), (0.7, 2.0), (1.9, 2.3)]
+for i, (x, y) in enumerate(stones):
+    block(&quot;Stone&quot; + str(i), (0.8, 0.8, 0.15), (x, y), color=&quot;grey&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;, z=0.1)
+
+# ---------- hills (spaced apart, sitting on the floor) ----------
+hills = [(&quot;HillW1&quot;, (8, 14, 8), (-18, -5)), (&quot;HillW2&quot;, (8, 14, 10), (-18, 10)),
+         (&quot;HillE1&quot;, (8, 14, 9), (18, -5)), (&quot;HillE2&quot;, (8, 14, 11), (18, 10)),
+         (&quot;HillN1&quot;, (9, 8, 9), (-9, 19)), (&quot;HillN2&quot;, (9, 8, 10), (9, 19)),
+         (&quot;HillS1&quot;, (12, 6, 5), (-12, -18)), (&quot;HillS2&quot;, (12, 6, 5), (12, -18))]
+for n, s, p in hills:
+    block(n, s, p, color=&quot;green&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;)
+
+# ---------- trees ----------
+trees = [(-9, -3), (-11, 3), (-8, 8), (-10, -9), (9, -6), (11, -1), (10, 12), (11, 5), (-6, 13)]
+for i, (x, y) in enumerate(trees):
+    block(&quot;Trunk&quot; + str(i), (0.4, 0.4, 2.0), (x, y), color=&quot;brown&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;)
+    block(&quot;Pine&quot; + str(i), (2.6, 2.6, 3.8), (x, y), color=&quot;green&quot;, shape=&quot;cone&quot;, role=&quot;scenery&quot;, z=2.0)
+
+# ---------- boulders on banks ----------
+rocks = [(-5.5, 6.5, 1.0), (5.0, -3.5, 0.9), (-7, -1, 0.7), (7.5, 6.6, 1.2), (1.6, 11.5, 0.8)]
+for i, (x, y, s) in enumerate(rocks):
+    block(&quot;Boulder&quot; + str(i), (s * 1.3, s, s * 0.7), (x, y), color=&quot;grey&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;)
+
+# ---------- flowers ----------
+block(&quot;Flower&quot;, (0.05, 0.05, 0.5), (6, 5.5), color=&quot;green&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;)
+block(&quot;FlowerHead&quot;, (0.22, 0.22, 0.12), (6, 5.5), color=&quot;pink&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.5)
+extra = [(-6, -6), (-5, 3), (-7.5, 5), (5.5, -8), (8, 1), (7.5, 9), (8.8, 7.5), (-3.5, -9)]
+for i, (x, y) in enumerate(extra):
+    block(&quot;Stem&quot; + str(i), (0.04, 0.04, 0.3), (x, y), color=&quot;green&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;)
+    block(&quot;Bloom&quot; + str(i), (0.15, 0.15, 0.1), (x, y), color=&quot;yellow&quot; if i % 2 == 0 else &quot;red&quot;,
+          shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.3)
+
+# ---------- characters ----------
+block(&quot;Ginger&quot;, (0.18, 0.4, 0.28), (-7.5, -10), color=&quot;orange&quot;, role=&quot;character&quot;)
+block(&quot;Smokey&quot;, (0.18, 0.4, 0.28), (-8.5, -10.5), color=&quot;grey&quot;, role=&quot;character&quot;)
+block(&quot;Butterfly&quot;, (0.14, 0.14, 0.08), (-6.5, -8), color=&quot;yellow&quot;, role=&quot;flying&quot;, z=0.8)
+
+# Butterfly: crosses the river, rests on the flower (20-24), then flies north over the valley
+walk(&quot;Butterfly&quot;, [(0, -6.5, -8), (3, -5.5, -4.5), (6, -4.5, -1.5), (9, -3.5, 1.5), (12, -1, 3.2),
+                   (15, 2, 4), (18, 5, 4.8), (20, 6, 5.5), (24, 6, 5.5), (26, 6.5, 7.6),
+                   (29, 5.5, 11.5), (32, 2.5, 15.5)])
+lift(&quot;Butterfly&quot;, [(0, 0.8), (3, 1.4), (6, 0.9), (9, 1.5), (12, 1.2), (15, 1.6), (18, 1.0),
+                   (20, 0.65), (24, 0.65), (26, 1.6), (29, 3.5), (32, 6)])
+
+# Ginger: bold, hesitates at the river, then leaps across, then chases up the bank
+walk(&quot;Ginger&quot;, [(0, -7.5, -10), (3, -6.5, -7), (6, -5.5, -4), (9, -4.5, -1), (11, -3.6, 2.2),
+                (15, -3.4, 2.3), (16, -1.6, 2.0), (17, -0.5, 2.4), (18, 0.7, 2.0), (19, 1.9, 2.3),
+                (20, 3.2, 3.0), (21, 4.5, 3.3), (22, 5.7, 3.5), (23, 6.6, 3.7), (24, 6.6, 3.7),
+                (25, 5.6, 4.5), (26, 5.3, 6.0), (27, 5.3, 7.4), (29, 5.4, 9.5), (31, 5.4, 11.2),
+                (32, 5.4, 11.2)])
+lift(&quot;Ginger&quot;, [(15, 0), (15.6, 0.45), (16, 0.25), (16.5, 0.25), (17, 0.25), (17.5, 0.25), (18, 0.25),
+                (18.6, 0.25), (19, 0.25), (19.6, 0.5), (20, 0)])
+
+# Smokey: careful, hops stone to stone, then creeps up the north lane
+walk(&quot;Smokey&quot;, [(0, -8.5, -10.5), (3, -7.5, -7.5), (6, -6.5, -4.5), (9, -5.5, -1.5), (11.5, -3.6, 1.6),
+                (13, -2.8, 2.0), (14, -1.6, 2.0), (15, -0.5, 2.4), (16, 0.7, 2.0), (17, 1.9, 2.3),
+                (18, 3.0, 2.8), (20, 3.6, 3.9), (21, 4.2, 4.4), (22, 4.8, 5.0), (23, 5.0, 5.2),
+                (24, 5.0, 5.2), (25, 4.7, 6.4), (27, 4.7, 8.3), (29, 4.7, 10.0), (31, 4.7, 11.3),
+                (32, 4.7, 11.3)])
+lift(&quot;Smokey&quot;, [(13, 0), (13.5, 0.5), (14, 0.25), (14.5, 0.5), (15, 0.25), (15.5, 0.5), (16, 0.25),
+                (16.5, 0.5), (17, 0.25), (17.5, 0.4), (18, 0)])
+
+face(&quot;Ginger&quot;, 23.8, &quot;Flower&quot;)
+face(&quot;Smokey&quot;, 23.8, &quot;Flower&quot;)
+face(&quot;Ginger&quot;, 32, &quot;Butterfly&quot;)
+face(&quot;Smokey&quot;, 32, &quot;Butterfly&quot;)
+
+# ---------- camera ----------
+# 1: low in the grass, kittens set off
+shot(0, 5, (-10, -14, 1.6), (-7, -9.5, 0.5), lens=28, pos_end=(-9.5, -7, 1.0),
+     look_at_end=(-5.5, -5, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 2: tracking Ginger along the bank
+shot(5, 11, (-2.5, -5, 0.5), &quot;Ginger&quot;, lens=35, pos_end=(-2.0, 0, 0.6), keep_in_frame=[&quot;Ginger&quot;])
+# 3: west bank, wider and further back so both kittens stay in frame
+shot(11, 16, (-6.0, 0.5, 0.9), (-2.5, 2.3, 0.3), lens=35, pos_end=(-6.0, 0.9, 0.9),
+     look_at_end=(-1.5, 2.3, 0.3), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 4: low from the south, along the stones
+shot(16, 20, (0.5, -1.2, 0.7), (0, 2.2, 0.4), lens=26, pos_end=(1.8, -1.0, 0.7),
+     look_at_end=(2, 2.5, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 5: from the east bank, kittens creep toward the flower on separate lanes
+shot(20, 24, (11.5, 2.0, 0.8), (5.5, 4.0, 0.4), lens=40, pos_end=(11.5, 2.3, 0.7),
+     look_at_end=(5.8, 4.6, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 6: tracking from the west bank as they chase the butterfly north
+shot(24, 28, (2.6, 4.0, 0.7), (5.6, 5.0, 0.4), lens=30, pos_end=(2.6, 8.0, 0.8),
+     look_at_end=(5.4, 9.2, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 7: rising pull-back, butterfly leaves over the valley
+shot(28, 32, (2.6, 8.0, 0.8), (5.0, 10.0, 0.5), lens=35, pos_end=(3.5, 2.0, 2.0),
+     look_at_end=(4.4, 12.5, 2.5))
+
+notes(beats=[(0, &quot;Ginger and Smokey spot a butterfly and race north along the west bank&quot;),
+             (5, &quot;Ginger leads the chase through the grass, butterfly drifting ahead&quot;),
+             (11, &quot;Butterfly crosses the river; Ginger stops at the edge, afraid of the water&quot;),
+             (13, &quot;Smokey finds the stepping stones and hops across&quot;),
+             (16, &quot;Ginger summons courage and bounds across the stones&quot;),
+             (20, &quot;Butterfly lands on a pink flower; kittens creep up and sit&quot;),
+             (24, &quot;Butterfly lifts off; the kittens chase it north up the bank&quot;),
+             (29, &quot;Butterfly soars away over the valley; the kittens sit and watch it go&quot;)],
+      lighting=&quot;Golden hour, late afternoon, low warm sun from the west casting long soft shadows, cool blue river, gentle hazy sky.&quot;,
+      assumptions=[&quot;Kittens made slightly large (0.18 x 0.4 x 0.28 m) so they read on camera&quot;,
+                   &quot;River about 4.6 m wide, built from stepped slabs; stepping stones 0.8 m wide spaced about 1.1 m&quot;,
+                   &quot;Hills are domed spheres around the valley with the river exiting north between the two north hills&quot;,
+                   &quot;Kittens run on separate lanes so they never pass through boulders or flowers&quot;],
+      story=&quot;Two kittens, bold Ginger and careful Smokey, chase a yellow butterfly through a green river valley. Ginger is frightened of the water, so Smokey finds the stepping stones and shows the way, and Ginger finally bounds across. The butterfly rests on a pink flower, the kittens creep up and sit beside it, then it flies off over the valley in the golden evening light while they chase a little way and sit to watch it go.&quot;)</pre></details><details><summary><b>Draft 4 (round 4): passed the checks</b></summary><pre style='background:#f6f6f6;padding:8px;overflow:auto;font-size:12px'>frame(1280, 720)
+room(44, 36, height=12, openings=[], walls=False, color=&quot;green&quot;)
+length(32)
+
+# ---------- river (stepped S-curve, slabs touch end to end without overlapping) ----------
+rv = [(2.5, -14, 7.9), (1.5, -6, 7.9), (0.0, 2, 7.9), (-1.5, 10, 7.9), (-0.5, 16, 3.9)]
+for i, (x, y, L) in enumerate(rv):
+    block(&quot;River&quot; + str(i), (4.6, L, 0.1), (x, y), color=&quot;blue&quot;, role=&quot;scenery&quot;)
+
+# river rocks (sit on the river surface)
+block(&quot;RiverRock1&quot;, (1.0, 1.0, 0.6), (1.2, -6.5), color=&quot;grey&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.1)
+block(&quot;RiverRock2&quot;, (0.8, 0.7, 0.5), (0.2, 7.5), color=&quot;grey&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.1)
+
+# stepping stones (on the river surface)
+stones = [(-1.6, 2.0), (-0.5, 2.4), (0.7, 2.0), (1.9, 2.3)]
+for i, (x, y) in enumerate(stones):
+    block(&quot;Stone&quot; + str(i), (0.8, 0.8, 0.15), (x, y), color=&quot;grey&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;, z=0.1)
+
+# ---------- hills (spaced apart, sitting on the floor) ----------
+hills = [(&quot;HillW1&quot;, (8, 14, 8), (-18, -5)), (&quot;HillW2&quot;, (8, 14, 10), (-18, 10)),
+         (&quot;HillE1&quot;, (8, 14, 9), (18, -5)), (&quot;HillE2&quot;, (8, 14, 11), (18, 10)),
+         (&quot;HillN1&quot;, (9, 8, 9), (-9, 19)), (&quot;HillN2&quot;, (9, 8, 10), (9, 19)),
+         (&quot;HillS1&quot;, (12, 6, 5), (-12, -18)), (&quot;HillS2&quot;, (12, 6, 5), (12, -18))]
+for n, s, p in hills:
+    block(n, s, p, color=&quot;green&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;)
+
+# ---------- trees ----------
+trees = [(-9, -3), (-11, 3), (-8, 8), (-10, -9), (9, -6), (11, -1), (10, 12), (11, 5), (-6, 13)]
+for i, (x, y) in enumerate(trees):
+    block(&quot;Trunk&quot; + str(i), (0.4, 0.4, 2.0), (x, y), color=&quot;brown&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;)
+    block(&quot;Pine&quot; + str(i), (2.6, 2.6, 3.8), (x, y), color=&quot;green&quot;, shape=&quot;cone&quot;, role=&quot;scenery&quot;, z=2.0)
+
+# ---------- boulders on banks ----------
+rocks = [(-5.5, 6.5, 1.0), (5.0, -3.5, 0.9), (-7, -1, 0.7), (7.5, 6.6, 1.2), (1.6, 11.5, 0.8)]
+for i, (x, y, s) in enumerate(rocks):
+    block(&quot;Boulder&quot; + str(i), (s * 1.3, s, s * 0.7), (x, y), color=&quot;grey&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;)
+
+# ---------- flowers ----------
+block(&quot;Flower&quot;, (0.05, 0.05, 0.5), (6, 5.5), color=&quot;green&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;)
+block(&quot;FlowerHead&quot;, (0.22, 0.22, 0.12), (6, 5.5), color=&quot;pink&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.5)
+extra = [(-6, -6), (-5, 3), (-7.5, 5), (5.5, -8), (8, 1), (7.5, 9), (8.8, 7.5), (-3.5, -9)]
+for i, (x, y) in enumerate(extra):
+    block(&quot;Stem&quot; + str(i), (0.04, 0.04, 0.3), (x, y), color=&quot;green&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;)
+    block(&quot;Bloom&quot; + str(i), (0.15, 0.15, 0.1), (x, y), color=&quot;yellow&quot; if i % 2 == 0 else &quot;red&quot;,
+          shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.3)
+
+# ---------- characters ----------
+block(&quot;Ginger&quot;, (0.18, 0.4, 0.28), (-7.5, -10), color=&quot;orange&quot;, role=&quot;character&quot;)
+block(&quot;Smokey&quot;, (0.18, 0.4, 0.28), (-8.5, -10.5), color=&quot;grey&quot;, role=&quot;character&quot;)
+block(&quot;Butterfly&quot;, (0.14, 0.14, 0.08), (-6.5, -8), color=&quot;yellow&quot;, role=&quot;flying&quot;, z=0.8)
+
+# Butterfly: crosses the river, rests on the flower (20-24), then flies north over the valley
+walk(&quot;Butterfly&quot;, [(0, -6.5, -8), (3, -5.5, -4.5), (6, -4.5, -1.5), (9, -3.5, 1.5), (12, -1, 3.2),
+                   (15, 2, 4), (18, 5, 4.8), (20, 6, 5.5), (24, 6, 5.5), (26, 6.5, 7.6),
+                   (29, 5.5, 11.5), (32, 2.5, 15.5)])
+lift(&quot;Butterfly&quot;, [(0, 0.8), (3, 1.4), (6, 0.9), (9, 1.5), (12, 1.2), (15, 1.6), (18, 1.0),
+                   (20, 0.65), (24, 0.65), (26, 1.6), (29, 3.5), (32, 6)])
+
+# Ginger: bold, hesitates at the river, then leaps across, then chases up the bank
+walk(&quot;Ginger&quot;, [(0, -7.5, -10), (3, -6.5, -7), (6, -5.5, -4), (9, -4.5, -1), (11, -3.6, 2.2),
+                (15, -3.4, 2.3), (16, -1.6, 2.0), (17, -0.5, 2.4), (18, 0.7, 2.0), (19, 1.9, 2.3),
+                (20, 3.2, 3.0), (21, 4.5, 3.3), (22, 5.7, 3.5), (23, 6.6, 3.7), (24, 6.6, 3.7),
+                (25, 5.6, 4.5), (26, 5.3, 6.0), (27, 5.3, 7.4), (29, 5.4, 9.5), (31, 5.4, 11.2),
+                (32, 5.4, 11.2)])
+lift(&quot;Ginger&quot;, [(15, 0), (15.6, 0.45), (16, 0.25), (16.5, 0.25), (17, 0.25), (17.5, 0.25), (18, 0.25),
+                (18.6, 0.25), (19, 0.25), (19.6, 0.5), (20, 0)])
+
+# Smokey: careful, hops stone to stone, then creeps up the north lane
+walk(&quot;Smokey&quot;, [(0, -8.5, -10.5), (3, -7.5, -7.5), (6, -6.5, -4.5), (9, -5.5, -1.5), (11.5, -3.6, 1.6),
+                (13, -2.8, 2.0), (14, -1.6, 2.0), (15, -0.5, 2.4), (16, 0.7, 2.0), (17, 1.9, 2.3),
+                (18, 3.0, 2.8), (20, 3.6, 3.9), (21, 4.2, 4.4), (22, 4.8, 5.0), (23, 5.0, 5.2),
+                (24, 5.0, 5.2), (25, 4.7, 6.4), (27, 4.7, 8.3), (29, 4.7, 10.0), (31, 4.7, 11.3),
+                (32, 4.7, 11.3)])
+lift(&quot;Smokey&quot;, [(13, 0), (13.5, 0.5), (14, 0.25), (14.5, 0.5), (15, 0.25), (15.5, 0.5), (16, 0.25),
+                (16.5, 0.5), (17, 0.25), (17.5, 0.4), (18, 0)])
+
+face(&quot;Ginger&quot;, 23.8, &quot;Flower&quot;)
+face(&quot;Smokey&quot;, 23.8, &quot;Flower&quot;)
+face(&quot;Ginger&quot;, 32, &quot;Butterfly&quot;)
+face(&quot;Smokey&quot;, 32, &quot;Butterfly&quot;)
+
+# ---------- camera ----------
+# 1: low in the grass, kittens set off
+shot(0, 5, (-10, -14, 1.6), (-7, -9.5, 0.5), lens=28, pos_end=(-9.5, -7, 1.0),
+     look_at_end=(-5.5, -5, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 2: tracking Ginger along the bank
+shot(5, 11, (-2.5, -5, 0.5), &quot;Ginger&quot;, lens=35, pos_end=(-2.0, 0, 0.6), keep_in_frame=[&quot;Ginger&quot;])
+# 3: west bank, wider and further back so both kittens stay in frame
+shot(11, 16, (-6.0, 0.5, 0.9), (-2.5, 2.3, 0.3), lens=35, pos_end=(-6.0, 0.9, 0.9),
+     look_at_end=(-1.5, 2.3, 0.3), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 4: low from the south, sliding east along the bank so the kittens stay separated on the stones
+shot(16, 20, (0.5, -1.2, 0.7), (0, 2.2, 0.4), lens=26, pos_end=(4.2, -1.0, 0.7),
+     look_at_end=(2.8, 3.0, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 5: from the east bank, kittens creep toward the flower on separate lanes
+shot(20, 24, (11.5, 2.0, 0.8), (5.5, 4.0, 0.4), lens=40, pos_end=(11.5, 2.3, 0.7),
+     look_at_end=(5.8, 4.6, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 6: tracking from the west bank as they chase the butterfly north
+shot(24, 28, (2.6, 4.0, 0.7), (5.6, 5.0, 0.4), lens=30, pos_end=(2.6, 8.0, 0.8),
+     look_at_end=(5.4, 9.2, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 7: rising pull-back, butterfly leaves over the valley
+shot(28, 32, (2.6, 8.0, 0.8), (5.0, 10.0, 0.5), lens=35, pos_end=(3.5, 2.0, 2.0),
+     look_at_end=(4.4, 12.5, 2.5))
+
+notes(beats=[(0, &quot;Ginger and Smokey spot a butterfly and race north along the west bank&quot;),
+             (5, &quot;Ginger leads the chase through the grass, butterfly drifting ahead&quot;),
+             (11, &quot;Butterfly crosses the river; Ginger stops at the edge, afraid of the water&quot;),
+             (13, &quot;Smokey finds the stepping stones and hops across&quot;),
+             (16, &quot;Ginger summons courage and bounds across the stones&quot;),
+             (20, &quot;Butterfly lands on a pink flower; kittens creep up and sit&quot;),
+             (24, &quot;Butterfly lifts off; the kittens chase it north up the bank&quot;),
+             (29, &quot;Butterfly soars away over the valley; the kittens sit and watch it go&quot;)],
+      lighting=&quot;Golden hour, late afternoon, low warm sun from the west casting long soft shadows, cool blue river, gentle hazy sky.&quot;,
+      assumptions=[&quot;Kittens made slightly large (0.18 x 0.4 x 0.28 m) so they read on camera&quot;,
+                   &quot;River about 4.6 m wide, built from stepped slabs; stepping stones 0.8 m wide spaced about 1.1 m&quot;,
+                   &quot;Hills are domed spheres around the valley with the river exiting north between the two north hills&quot;,
+                   &quot;Kittens run on separate lanes so they never pass through boulders or flowers&quot;],
+      story=&quot;Two kittens, bold Ginger and careful Smokey, chase a yellow butterfly through a green river valley. Ginger is frightened of the water, so Smokey finds the stepping stones and shows the way, and Ginger finally bounds across. The butterfly rests on a pink flower, the kittens creep up and sit beside it, then it flies off over the valley in the golden evening light while they chase a little way and sit to watch it go.&quot;)</pre></details><details><summary><b>Draft 5 (round 5): passed the checks</b></summary><pre style='background:#f6f6f6;padding:8px;overflow:auto;font-size:12px'>frame(1280, 720)
+room(44, 36, height=12, openings=[], walls=False, color=&quot;green&quot;)
+length(32)
+
+# ---------- river (stepped S-curve, slabs touch end to end without overlapping) ----------
+rv = [(2.5, -14, 7.9), (1.5, -6, 7.9), (0.0, 2, 7.9), (-1.5, 10, 7.9), (-0.5, 16, 3.9)]
+for i, (x, y, L) in enumerate(rv):
+    block(&quot;River&quot; + str(i), (4.6, L, 0.1), (x, y), color=&quot;blue&quot;, role=&quot;scenery&quot;)
+
+# river rocks (sit on the river surface)
+block(&quot;RiverRock1&quot;, (1.0, 1.0, 0.6), (1.2, -6.5), color=&quot;grey&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.1)
+block(&quot;RiverRock2&quot;, (0.8, 0.7, 0.5), (0.2, 7.5), color=&quot;grey&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.1)
+
+# stepping stones (on the river surface)
+stones = [(-1.6, 2.0), (-0.5, 2.4), (0.7, 2.0), (1.9, 2.3)]
+for i, (x, y) in enumerate(stones):
+    block(&quot;Stone&quot; + str(i), (0.8, 0.8, 0.15), (x, y), color=&quot;grey&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;, z=0.1)
+
+# ---------- mountains (cones that sit flat on the floor, ringing the valley) ----------
+hills = [(&quot;HillW1&quot;, (8, 14, 7), (-18, -5)), (&quot;HillW2&quot;, (8, 14, 9), (-18, 10)),
+         (&quot;HillE1&quot;, (8, 14, 8), (18, -5)), (&quot;HillE2&quot;, (8, 14, 10), (18, 10)),
+         (&quot;HillN1&quot;, (9, 8, 8), (-9, 19)), (&quot;HillN2&quot;, (9, 8, 9), (9, 19)),
+         (&quot;HillS1&quot;, (12, 6, 5), (-12, -18)), (&quot;HillS2&quot;, (12, 6, 5), (12, -18))]
+for n, s, p in hills:
+    block(n, s, p, color=&quot;green&quot;, shape=&quot;cone&quot;, role=&quot;scenery&quot;)
+
+# ---------- trees ----------
+trees = [(-9, -3), (-11, 3), (-8, 8), (-10, -9), (9, -6), (11, -1), (10, 12), (11, 5), (-6, 13)]
+for i, (x, y) in enumerate(trees):
+    block(&quot;Trunk&quot; + str(i), (0.4, 0.4, 2.0), (x, y), color=&quot;brown&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;)
+    block(&quot;Pine&quot; + str(i), (2.6, 2.6, 3.8), (x, y), color=&quot;green&quot;, shape=&quot;cone&quot;, role=&quot;scenery&quot;, z=2.0)
+
+# ---------- boulders on banks ----------
+rocks = [(-5.5, 6.5, 1.0), (5.0, -3.5, 0.9), (-7, -1, 0.7), (7.5, 6.6, 1.2), (1.6, 11.5, 0.8)]
+for i, (x, y, s) in enumerate(rocks):
+    block(&quot;Boulder&quot; + str(i), (s * 1.3, s, s * 0.7), (x, y), color=&quot;grey&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;)
+
+# ---------- flowers ----------
+block(&quot;Flower&quot;, (0.05, 0.05, 0.5), (6, 5.5), color=&quot;green&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;)
+block(&quot;FlowerHead&quot;, (0.22, 0.22, 0.12), (6, 5.5), color=&quot;pink&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.5)
+extra = [(-6, -6), (-5, 3), (-7.5, 5), (5.5, -8), (8, 1), (7.5, 9), (8.8, 7.5), (-3.5, -9)]
+for i, (x, y) in enumerate(extra):
+    block(&quot;Stem&quot; + str(i), (0.04, 0.04, 0.3), (x, y), color=&quot;green&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;)
+    block(&quot;Bloom&quot; + str(i), (0.15, 0.15, 0.1), (x, y), color=&quot;yellow&quot; if i % 2 == 0 else &quot;red&quot;,
+          shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.3)
+
+# ---------- characters ----------
+block(&quot;Ginger&quot;, (0.18, 0.4, 0.28), (-7.5, -10), color=&quot;orange&quot;, role=&quot;character&quot;)
+block(&quot;Smokey&quot;, (0.18, 0.4, 0.28), (-8.5, -10.5), color=&quot;grey&quot;, role=&quot;character&quot;)
+block(&quot;Butterfly&quot;, (0.14, 0.14, 0.08), (-6.5, -8), color=&quot;yellow&quot;, role=&quot;flying&quot;, z=0.8)
+
+# Butterfly: crosses the river, rests on the flower (20-24), then flies north over the valley
+walk(&quot;Butterfly&quot;, [(0, -6.5, -8), (3, -5.5, -4.5), (6, -4.5, -1.5), (9, -3.5, 1.5), (12, -1, 3.2),
+                   (15, 2, 4), (18, 5, 4.8), (20, 6, 5.5), (24, 6, 5.5), (26, 6.5, 7.6),
+                   (29, 5.5, 11.5), (32, 2.5, 15.5)])
+lift(&quot;Butterfly&quot;, [(0, 0.8), (3, 1.4), (6, 0.9), (9, 1.5), (12, 1.2), (15, 1.6), (18, 1.0),
+                   (20, 0.65), (24, 0.65), (26, 1.6), (29, 3.5), (32, 6)])
+
+# Ginger: bold, hesitates at the river, then leaps across, then chases up the bank
+walk(&quot;Ginger&quot;, [(0, -7.5, -10), (3, -6.5, -7), (6, -5.5, -4), (9, -4.5, -1), (11, -3.6, 2.2),
+                (15, -3.4, 2.3), (16, -1.6, 2.0), (17, -0.5, 2.4), (18, 0.7, 2.0), (19, 1.9, 2.3),
+                (20, 3.2, 3.0), (21, 4.5, 3.3), (22, 5.7, 3.5), (23, 6.6, 3.7), (24, 6.6, 3.7),
+                (25, 5.6, 4.5), (26, 5.3, 6.0), (27, 5.3, 7.4), (29, 5.4, 9.5), (31, 5.4, 11.2),
+                (32, 5.4, 11.2)])
+lift(&quot;Ginger&quot;, [(15, 0), (15.6, 0.45), (16, 0.25), (16.5, 0.25), (17, 0.25), (17.5, 0.25), (18, 0.25),
+                (18.6, 0.25), (19, 0.25), (19.6, 0.5), (20, 0)])
+
+# Smokey: careful, hops stone to stone, then creeps up the north lane
+walk(&quot;Smokey&quot;, [(0, -8.5, -10.5), (3, -7.5, -7.5), (6, -6.5, -4.5), (9, -5.5, -1.5), (11.5, -3.6, 1.6),
+                (13, -2.8, 2.0), (14, -1.6, 2.0), (15, -0.5, 2.4), (16, 0.7, 2.0), (17, 1.9, 2.3),
+                (18, 3.0, 2.8), (20, 3.6, 3.9), (21, 4.2, 4.4), (22, 4.8, 5.0), (23, 5.0, 5.2),
+                (24, 5.0, 5.2), (25, 4.7, 6.4), (27, 4.7, 8.3), (29, 4.7, 10.0), (31, 4.7, 11.3),
+                (32, 4.7, 11.3)])
+lift(&quot;Smokey&quot;, [(13, 0), (13.5, 0.5), (14, 0.25), (14.5, 0.5), (15, 0.25), (15.5, 0.5), (16, 0.25),
+                (16.5, 0.5), (17, 0.25), (17.5, 0.4), (18, 0)])
+
+face(&quot;Ginger&quot;, 23.8, &quot;Flower&quot;)
+face(&quot;Smokey&quot;, 23.8, &quot;Flower&quot;)
+face(&quot;Ginger&quot;, 32, &quot;Butterfly&quot;)
+face(&quot;Smokey&quot;, 32, &quot;Butterfly&quot;)
+
+# ---------- camera ----------
+# 1: low in the grass, kittens set off
+shot(0, 5, (-10, -14, 1.6), (-7, -9.5, 0.5), lens=28, pos_end=(-9.5, -7, 1.0),
+     look_at_end=(-5.5, -5, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 2: tracking Ginger along the bank
+shot(5, 11, (-2.5, -5, 0.5), &quot;Ginger&quot;, lens=35, pos_end=(-2.0, 0, 0.6), keep_in_frame=[&quot;Ginger&quot;])
+# 3: west bank, wider and further back so both kittens stay in frame
+shot(11, 16, (-6.0, 0.5, 0.9), (-2.5, 2.3, 0.3), lens=35, pos_end=(-6.0, 0.9, 0.9),
+     look_at_end=(-1.5, 2.3, 0.3), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 4: low from the south, sliding east along the bank so the kittens stay separated on the stones
+shot(16, 20, (0.5, -1.2, 0.7), (0, 2.2, 0.4), lens=26, pos_end=(4.2, -1.0, 0.7),
+     look_at_end=(2.8, 3.0, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 5: from the east bank, kittens creep toward the flower on separate lanes
+shot(20, 24, (11.5, 2.0, 0.8), (5.5, 4.0, 0.4), lens=40, pos_end=(11.5, 2.3, 0.7),
+     look_at_end=(5.8, 4.6, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 6: tracking from the west bank as they chase the butterfly north
+shot(24, 28, (2.6, 4.0, 0.7), (5.6, 5.0, 0.4), lens=30, pos_end=(2.6, 8.0, 0.8),
+     look_at_end=(5.4, 9.2, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 7: low behind the kittens, easing back and tilting up to follow the butterfly into the sky
+shot(28, 32, (2.6, 8.0, 0.8), (5.0, 10.0, 0.5), lens=40, pos_end=(3.6, 6.5, 0.6),
+     look_at_end=(3.5, 13.0, 3.2))
+
+notes(beats=[(0, &quot;Ginger and Smokey spot a butterfly and race north along the west bank&quot;),
+             (5, &quot;Ginger leads the chase through the grass, butterfly drifting ahead&quot;),
+             (11, &quot;Butterfly crosses the river; Ginger stops at the edge, afraid of the water&quot;),
+             (13, &quot;Smokey finds the stepping stones and hops across&quot;),
+             (16, &quot;Ginger summons courage and bounds across the stones&quot;),
+             (20, &quot;Butterfly lands on a pink flower; kittens creep up and sit&quot;),
+             (24, &quot;Butterfly lifts off; the kittens chase it north up the bank&quot;),
+             (29, &quot;Butterfly soars away over the valley; the kittens sit and watch it go&quot;)],
+      lighting=&quot;Golden hour, late afternoon, low warm sun from the west casting long soft shadows, cool blue river, gentle hazy sky.&quot;,
+      assumptions=[&quot;Kittens made slightly large (0.18 x 0.4 x 0.28 m) so they read on camera&quot;,
+                   &quot;River about 4.6 m wide, built from stepped slabs; stepping stones 0.8 m wide spaced about 1.1 m&quot;,
+                   &quot;Mountains are cones ringing the valley, with the river exiting north between the two north peaks&quot;,
+                   &quot;Kittens run on separate lanes so they never pass through boulders or flowers&quot;],
+      story=&quot;Two kittens, bold Ginger and careful Smokey, chase a yellow butterfly through a green river valley. Ginger is frightened of the water, so Smokey finds the stepping stones and shows the way, and Ginger finally bounds across. The butterfly rests on a pink flower, the kittens creep up and sit beside it, then it flies off over the valley in the golden evening light while they chase a little way and sit to watch it go.&quot;)</pre></details><details><summary><b>Draft 6 (round 6): passed the checks</b></summary><pre style='background:#f6f6f6;padding:8px;overflow:auto;font-size:12px'>frame(1280, 720)
+room(44, 36, height=12, openings=[], walls=False, color=&quot;green&quot;)
+length(32)
+
+# ---------- river (stepped S-curve, slabs touch end to end without overlapping) ----------
+rv = [(2.5, -14, 7.9), (1.5, -6, 7.9), (0.0, 2, 7.9), (-1.5, 10, 7.9), (-0.5, 16, 3.9)]
+for i, (x, y, L) in enumerate(rv):
+    block(&quot;River&quot; + str(i), (4.6, L, 0.1), (x, y), color=&quot;blue&quot;, role=&quot;scenery&quot;)
+
+# river rocks (sit on the river surface)
+block(&quot;RiverRock1&quot;, (1.0, 1.0, 0.6), (1.2, -6.5), color=&quot;grey&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.1)
+block(&quot;RiverRock2&quot;, (0.8, 0.7, 0.5), (0.2, 7.5), color=&quot;grey&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.1)
+
+# stepping stones (on the river surface)
+stones = [(-1.6, 2.0), (-0.5, 2.4), (0.7, 2.0), (1.9, 2.3)]
+for i, (x, y) in enumerate(stones):
+    block(&quot;Stone&quot; + str(i), (0.8, 0.8, 0.15), (x, y), color=&quot;grey&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;, z=0.1)
+
+# ---------- mountains (cones that sit flat on the floor, ringing the valley) ----------
+hills = [(&quot;HillW1&quot;, (8, 14, 7), (-18, -5)), (&quot;HillW2&quot;, (8, 14, 9), (-18, 10)),
+         (&quot;HillE1&quot;, (8, 14, 8), (18, -5)), (&quot;HillE2&quot;, (8, 14, 10), (18, 10)),
+         (&quot;HillN1&quot;, (9, 8, 8), (-9, 19)), (&quot;HillN2&quot;, (9, 8, 9), (9, 19)),
+         (&quot;HillS1&quot;, (12, 6, 5), (-12, -18)), (&quot;HillS2&quot;, (12, 6, 5), (12, -18))]
+for n, s, p in hills:
+    block(n, s, p, color=&quot;green&quot;, shape=&quot;cone&quot;, role=&quot;scenery&quot;)
+
+# ---------- trees ----------
+trees = [(-9, -3), (-11, 3), (-8, 8), (-10, -9), (9, -6), (11, -1), (10, 12), (11, 5), (-6, 13)]
+for i, (x, y) in enumerate(trees):
+    block(&quot;Trunk&quot; + str(i), (0.4, 0.4, 2.0), (x, y), color=&quot;brown&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;)
+    block(&quot;Pine&quot; + str(i), (2.6, 2.6, 3.8), (x, y), color=&quot;green&quot;, shape=&quot;cone&quot;, role=&quot;scenery&quot;, z=2.0)
+
+# ---------- boulders on banks ----------
+rocks = [(-5.5, 6.5, 1.0), (5.0, -3.5, 0.9), (-7, -1, 0.7), (7.5, 6.6, 1.2), (1.6, 11.5, 0.8)]
+for i, (x, y, s) in enumerate(rocks):
+    block(&quot;Boulder&quot; + str(i), (s * 1.3, s, s * 0.7), (x, y), color=&quot;grey&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;)
+
+# ---------- flowers ----------
+block(&quot;Flower&quot;, (0.05, 0.05, 0.5), (6, 5.5), color=&quot;green&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;)
+block(&quot;FlowerHead&quot;, (0.22, 0.22, 0.12), (6, 5.5), color=&quot;pink&quot;, shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.5)
+extra = [(-6, -6), (-5, 3), (-7.5, 5), (5.5, -8), (8, 1), (7.5, 9), (8.8, 7.5), (-3.5, -9)]
+for i, (x, y) in enumerate(extra):
+    block(&quot;Stem&quot; + str(i), (0.04, 0.04, 0.3), (x, y), color=&quot;green&quot;, shape=&quot;cylinder&quot;, role=&quot;scenery&quot;)
+    block(&quot;Bloom&quot; + str(i), (0.15, 0.15, 0.1), (x, y), color=&quot;yellow&quot; if i % 2 == 0 else &quot;red&quot;,
+          shape=&quot;sphere&quot;, role=&quot;scenery&quot;, z=0.3)
+
+# ---------- characters ----------
+block(&quot;Ginger&quot;, (0.18, 0.4, 0.28), (-7.5, -10), color=&quot;orange&quot;, role=&quot;character&quot;)
+block(&quot;Smokey&quot;, (0.18, 0.4, 0.28), (-8.5, -10.5), color=&quot;grey&quot;, role=&quot;character&quot;)
+block(&quot;Butterfly&quot;, (0.14, 0.14, 0.08), (-6.5, -8), color=&quot;yellow&quot;, role=&quot;flying&quot;, z=0.8)
+
+# Butterfly: crosses the river, rests on the flower (20-24), then drifts north and up
+walk(&quot;Butterfly&quot;, [(0, -6.5, -8), (3, -5.5, -4.5), (6, -4.5, -1.5), (9, -3.5, 1.5), (12, -1, 3.2),
+                   (15, 2, 4), (18, 5, 4.8), (20, 6, 5.5), (24, 6, 5.5), (26, 6.5, 7.6),
+                   (29, 5.5, 11.5), (32, 2.5, 15.5)])
+lift(&quot;Butterfly&quot;, [(0, 0.8), (3, 1.4), (6, 0.9), (9, 1.5), (12, 1.2), (15, 1.6), (18, 1.0),
+                   (20, 0.65), (24, 0.65), (26, 1.6), (29, 2.5), (32, 4.5)])
+
+# Ginger: bold, hesitates at the river, then leaps across, then chases up the bank
+walk(&quot;Ginger&quot;, [(0, -7.5, -10), (3, -6.5, -7), (6, -5.5, -4), (9, -4.5, -1), (11, -3.6, 2.2),
+                (15, -3.4, 2.3), (16, -1.6, 2.0), (17, -0.5, 2.4), (18, 0.7, 2.0), (19, 1.9, 2.3),
+                (20, 3.2, 3.0), (21, 4.5, 3.3), (22, 5.7, 3.5), (23, 6.6, 3.7), (24, 6.6, 3.7),
+                (25, 5.6, 4.5), (26, 5.3, 6.0), (27, 5.3, 7.4), (29, 5.4, 9.5), (31, 5.4, 11.2),
+                (32, 5.4, 11.2)])
+lift(&quot;Ginger&quot;, [(15, 0), (15.6, 0.45), (16, 0.25), (16.5, 0.25), (17, 0.25), (17.5, 0.25), (18, 0.25),
+                (18.6, 0.25), (19, 0.25), (19.6, 0.5), (20, 0)])
+
+# Smokey: careful, hops stone to stone, then creeps up the north lane
+walk(&quot;Smokey&quot;, [(0, -8.5, -10.5), (3, -7.5, -7.5), (6, -6.5, -4.5), (9, -5.5, -1.5), (11.5, -3.6, 1.6),
+                (13, -2.8, 2.0), (14, -1.6, 2.0), (15, -0.5, 2.4), (16, 0.7, 2.0), (17, 1.9, 2.3),
+                (18, 3.0, 2.8), (20, 3.6, 3.9), (21, 4.2, 4.4), (22, 4.8, 5.0), (23, 5.0, 5.2),
+                (24, 5.0, 5.2), (25, 4.7, 6.4), (27, 4.7, 8.3), (29, 4.7, 10.0), (31, 4.7, 11.3),
+                (32, 4.7, 11.3)])
+lift(&quot;Smokey&quot;, [(13, 0), (13.5, 0.5), (14, 0.25), (14.5, 0.5), (15, 0.25), (15.5, 0.5), (16, 0.25),
+                (16.5, 0.5), (17, 0.25), (17.5, 0.4), (18, 0)])
+
+face(&quot;Ginger&quot;, 23.8, &quot;Flower&quot;)
+face(&quot;Smokey&quot;, 23.8, &quot;Flower&quot;)
+face(&quot;Ginger&quot;, 32, &quot;Butterfly&quot;)
+face(&quot;Smokey&quot;, 32, &quot;Butterfly&quot;)
+
+# ---------- camera ----------
+# 1: low in the grass, kittens set off
+shot(0, 5, (-10, -14, 1.6), (-7, -9.5, 0.5), lens=28, pos_end=(-9.5, -7, 1.0),
+     look_at_end=(-5.5, -5, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 2: tracking Ginger along the bank
+shot(5, 11, (-2.5, -5, 0.5), &quot;Ginger&quot;, lens=35, pos_end=(-2.0, 0, 0.6), keep_in_frame=[&quot;Ginger&quot;])
+# 3: west bank, wider and further back so both kittens stay in frame
+shot(11, 16, (-6.0, 0.5, 0.9), (-2.5, 2.3, 0.3), lens=35, pos_end=(-6.0, 0.9, 0.9),
+     look_at_end=(-1.5, 2.3, 0.3), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 4: low from the south, sliding east along the bank so the kittens stay separated on the stones
+shot(16, 20, (0.5, -1.2, 0.7), (0, 2.2, 0.4), lens=26, pos_end=(4.2, -1.0, 0.7),
+     look_at_end=(2.8, 3.0, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 5: from the east bank, kittens creep toward the flower on separate lanes
+shot(20, 24, (11.5, 2.0, 0.8), (5.5, 4.0, 0.4), lens=40, pos_end=(11.5, 2.3, 0.7),
+     look_at_end=(5.8, 4.6, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 6: tracking from the west bank as they chase the butterfly north
+shot(24, 28, (2.6, 4.0, 0.7), (5.6, 5.0, 0.4), lens=30, pos_end=(2.6, 8.0, 0.8),
+     look_at_end=(5.4, 9.2, 0.4), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+# 7: low behind the kittens (between their lanes), easing back; gaze stays near the grass
+#    so the kittens stay in frame while the butterfly climbs into the sky above them
+shot(28, 32, (5.05, 6.0, 0.6), (5.0, 9.5, 0.6), lens=35, pos_end=(5.05, 5.5, 0.9),
+     look_at_end=(4.6, 12.5, 1.5), keep_in_frame=[&quot;Ginger&quot;, &quot;Smokey&quot;])
+
+notes(beats=[(0, &quot;Ginger and Smokey spot a butterfly and race north along the west bank&quot;),
+             (5, &quot;Ginger leads the chase through the grass, butterfly drifting ahead&quot;),
+             (11, &quot;Butterfly crosses the river; Ginger stops at the edge, afraid of the water&quot;),
+             (13, &quot;Smokey finds the stepping stones and hops across&quot;),
+             (16, &quot;Ginger summons courage and bounds across the stones&quot;),
+             (20, &quot;Butterfly lands on a pink flower; kittens creep up and sit&quot;),
+             (24, &quot;Butterfly lifts off; the kittens chase it north up the bank&quot;),
+             (29, &quot;Butterfly drifts away over the valley; the kittens sit and watch it go&quot;)],
+      lighting=&quot;Golden hour, late afternoon, low warm sun from the west casting long soft shadows, cool blue river, gentle hazy sky.&quot;,
+      assumptions=[&quot;Kittens made slightly large (0.18 x 0.4 x 0.28 m) so they read on camera&quot;,
+                   &quot;River about 4.6 m wide, built from stepped slabs; stepping stones 0.8 m wide spaced about 1.1 m&quot;,
+                   &quot;Mountains are cones ringing the valley, with the river exiting north between the two north peaks&quot;,
+                   &quot;Kittens run on separate lanes so they never pass through boulders or flowers&quot;],
+      story=&quot;Two kittens, bold Ginger and careful Smokey, chase a yellow butterfly through a green river valley. Ginger is frightened of the water, so Smokey finds the stepping stones and shows the way, and Ginger finally bounds across. The butterfly rests on a pink flower, the kittens creep up and sit beside it, then it flies off over the valley in the golden evening light while they chase a little way and sit to watch it go.&quot;)</pre></details><h3>11. Limits for this run</h3><ul><li>No logic warnings left.</li><li>Blocks show position, size, facing and timing - not body pose, faces or materials.</li></ul>

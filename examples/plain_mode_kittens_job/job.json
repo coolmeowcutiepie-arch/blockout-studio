@@ -1,0 +1,24 @@
+{
+ "id": "2026-12-19_2040_two-kittens-running-in-a-valle",
+ "created": "2026-12-19 20:40",
+ "story": "two kittens running in a valley with river",
+ "mode": "plain",
+ "inputs": [],
+ "versions": [
+  {
+   "v": 1,
+   "feedback": null,
+   "issues": [],
+   "tokens": 25874,
+   "blend": "v1/scene.blend",
+   "video": "v1/blockout.mp4",
+   "script": "v1/script.py",
+   "summary": "v1/summary.html",
+   "summary_md": "v1/summary.md",
+   "stills": [
+    "v1/stills/frame_0121.png"
+   ]
+  }
+ ],
+ "treatment": "**Plan:** I'm building a wide open valley floor with a blue river running north\u2013south down the middle. Hills rise on both sides, with a few trees and rocks. Two kittens, one orange and one grey, race north along the west bank, with the grey one a little behind and weaving. A single side-tracking camera sits low on the west side. It moves north at about the kittens' speed and looks across at them, with the river and east hills behind."
+}

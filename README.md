@@ -15,6 +15,16 @@ Pick one under the story box:
 Run both on the same idea to see what the extra invention adds. Example results for "two kittens running in a valley with a river" are in `examples/`: `plain_mode_kittens.blend` and `story_mode_kittens.blend` (open in Blender, press Numpad 0 and Space). `examples/website_story_mode_kittens.html` and `examples/website_plain_mode_kittens.html` are saved copies of the site page after a run (the preview pictures and director sheet are not included, so only the text and log show). Screenshots: `examples/images/story_mode_kittens.png` and `story_mode_kittens_topdown.png` (Story mode) and `examples/images/plain_mode_kittens_overview.png` and `plain_mode_kittens_camera_view.png` (Plain mode). The sheet says which mode made it. Photos work the same in both modes.
 Lighting is written as notes on the sheet (for the video generator); the Blender render itself uses flat block colours.
 
+### Example: "Two kittens running in a valley with a river"
+
+| | Top-down view | Camera view |
+|---|---|---|
+| **Plain** | ![Plain mode, top-down](examples/images/plain_mode_kittens_overview.png) | ![Plain mode, camera view](examples/images/plain_mode_kittens_camera_view.png) |
+| **Story** | ![Story mode, top-down](examples/images/story_mode_kittens_topdown.png) | ![Story mode, camera view](examples/images/story_mode_kittens.png) |
+
+The full finished jobs, with the video (`blockout.mp4`), `scene.blend`, script, preview stills and director sheet, are in
+`examples/plain_mode_kittens_job/` and `examples/story_mode_kittens_job/`.
+
 ```
 your story (+ optional photos) -> Claude writes a short script -> logic checks fix mistakes
         -> Blender builds the blockout -> Claude looks at previews -> .blend + video + director sheet

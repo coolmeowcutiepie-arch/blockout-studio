@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-19_2023_two-kittens-running-in-a-valle",
+ "created": "2026-12-19 20:23",
+ "story": "two kittens running in a valley with river",
+ "mode": "story",
+ "inputs": [],
+ "versions": [
+  {
+   "v": 1,
+   "feedback": null,
+   "issues": [],
+   "tokens": 219921,
+   "blend": "v1/scene.blend",
+   "video": "v1/blockout.mp4",
+   "script": "v1/script.py",
+   "summary": "v1/summary.html",
+   "summary_md": "v1/summary.md",
+   "stills": [
+    "v1/stills/frame_0061.png",
+    "v1/stills/frame_0193.png",
+    "v1/stills/frame_0325.png",
+    "v1/stills/frame_0433.png",
+    "v1/stills/frame_0529.png",
+    "v1/stills/frame_0625.png",
+    "v1/stills/frame_0721.png"
+   ]
+  }
+ ],
+ "treatment": "## Plan\n\n**Story: \"The Stepping Stones\"**\nTwo kittens live in a green valley split by a winding river: bold, orange **Ginger** and careful, grey **Smokey**. A yellow **Butterfly** drifts down the west bank and Ginger decides she must catch it. Both kittens race north along the bank after it.\n\n- **Beginning:** the kittens tumble after the butterfly through the grass.\n- **Middle:** the butterfly crosses the river. Ginger skids to a stop at the water's edge and hesitates. Smokey spots the line of stepping stones, hops across them one by one, and Ginger follows with a nervous bounding leap.\n- **End:** the butterfly lands on a pink flower beside a boulder. The kittens creep up and sit side by side, watching it. It lifts off, they chase it a little way up the slope, then sit and watch it vanish over the hills in the golden evening light.\n\n**Place and landmarks**\n- The valley floor is green, with the river running north\u2013south in a gentle S-curve through the middle. The river is built from five slightly rotated blue slabs.\n- Domed hills (squashed spheres) close the valley on the west, east and north, leaving a gap where the river exits.\n- There are cone-and-trunk pine trees on both banks and boulders on the banks and in the water.\n- Four stepping stones cross at y\u22482. The pink flower and boulder sit on the east bank at (6, 5.5).\n\n**Movement**\n- The kittens walk and hop (lift) on the stones. Ginger hesitates at the bank from t=11 to 15.\n- The butterfly flies with changing heights, lands on the flower from t=20 to 24, then climbs away.\n\n**Camera (kittens are small, so shots are close and low)**\n1. 0\u20135 s: low, 28\u201330 mm, tracking the kittens' start through the grass.\n2. 5\u201311 s: from the river side, 35 mm, tracking Ginger as she runs along the bank.\n3. 11\u201316 s: from the west bank, 45 mm, Ginger hesitating while Smokey starts across.\n4. 16\u201320 s: low, 26 mm, from the south, sliding along the stones as both cross.\n5. 20\u201324 s: 40 mm over-the-shoulder from the south-east as the kittens creep up and the butterfly lands.\n6. 24\u201328 s: 35 mm tracking the kittens' chase.\n7. 28\u201332 s: a rising pull-back, 40 mm, showing the kittens small in the big valley.\n\n**Lighting:** late-afternoon golden hour, low sun from the west, long soft shadows, warm light on the grass and cool blue water."
+}
