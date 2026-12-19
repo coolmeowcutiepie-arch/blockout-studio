@@ -12,7 +12,7 @@ Pick one under the story box:
 - **Plain** - Claude builds your idea with the building commands and nothing else added. It decides the details itself, but no one pushes it to invent.
 - **Story** - the same, and Claude is also asked to invent the world, a small story, the camera shots and the lighting before it builds. The plan and the lighting notes appear on the director sheet.
 
-Run both on the same idea to see what the extra invention adds. The sheet says which mode made it. Photos work the same in both modes.
+Run both on the same idea to see what the extra invention adds. Example results for "two kittens running in a valley with a river" are in `examples/`: `plain_mode_kittens.blend` and `story_mode_kittens.blend` (open in Blender, press Numpad 0 and Space). The sheet says which mode made it. Photos work the same in both modes.
 Lighting is written as notes on the sheet (for the video generator); the Blender render itself uses flat block colours.
 
 ```
