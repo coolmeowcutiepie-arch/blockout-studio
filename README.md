@@ -20,7 +20,7 @@ Lighting is written as notes on the sheet (for the video generator); the Blender
 | | Top-down view | Camera view |
 |---|---|---|
 | **Plain** | ![Plain mode, top-down](examples/images/plain_mode_kittens_overview.png) | ![Plain mode, camera view](examples/images/plain_mode_kittens_camera_view.png) |
-| **Story** | ![Story mode, top-down](examples/images/story_mode_kittens_topdown_annotated.png) | ![Story mode, camera view](examples/images/story_mode_kittens.png) |
+| **Story** | ![Story mode, top-down](examples/images/story_mode_kittens_topdown.png) | ![Story mode, camera view](examples/images/story_mode_kittens.png) |
 
 The full finished jobs, with the video (`blockout.mp4`), `scene.blend`, script, preview stills and director sheet, are in
 `examples/plain_mode_kittens_job/` and `examples/story_mode_kittens_job/`.
