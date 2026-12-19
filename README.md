@@ -72,9 +72,6 @@ your story (+ optional photos) -> Claude writes a short script -> logic checks f
         -> Blender builds the blockout -> Claude looks at previews -> .blend + video + director sheet
 ```
 
-![The results page](docs/images/results-page.png)
-<!-- Add a screenshot of the finished results page here (the stills and director sheet). -->
-
 ---
 
 > [!IMPORTANT]
@@ -95,9 +92,6 @@ your story (+ optional photos) -> Claude writes a short script -> logic checks f
 > has the colours. A red message "Could not read asset listing 'Online Essentials'" is Blender failing to reach its online asset
 > library. It is harmless.
 
-![Viewport before and after](docs/images/viewport-before-after.png)
-<!-- Add a before (grey) / after (coloured, camera view) screenshot here. -->
-
 ---
 
 ## What you give it, and what you get
@@ -109,9 +103,6 @@ your story (+ optional photos) -> Claude writes a short script -> logic checks f
 | Optional photos of characters and props (the file name becomes the asset name, e.g. `robot.png`) | Preview stills (one per camera shot) |
 | | `script.py`: the script Claude wrote |
 | | `summary.html` / `summary.md`: the **director sheet** (below) |
-
-![A preview still](docs/images/preview-stills.png)
-<!-- Add a screenshot of the preview stills here. -->
 
 ### The director sheet
 Every version comes with a sheet that explains exactly what happened:
@@ -125,9 +116,6 @@ Every version comes with a sheet that explains exactly what happened:
 8. **Limits for this run**: any warnings left over.
 
 See `examples/kittens_valley_director_sheet.md` for a full example.
-
-![The director sheet](docs/images/director-sheet.png)
-<!-- Add a screenshot of the director sheet here. -->
 
 ---
 
@@ -161,9 +149,6 @@ Never share your key or commit `.env` (it is already in `.gitignore`).
 5. **Want a change?** Type it in the box under the results ("make shot 3 closer to the kittens", "make the river wider") and click
    **Reshoot**. Claude revises and writes **v2** in the same job folder. Earlier versions are kept, and old jobs can be reopened
    from the dropdown at the top of the page.
-
-![The reshoot box](docs/images/reshoot.png)
-<!-- Add a screenshot of the reshoot box / version links here. -->
 
 Using it with a video generator: send `blockout.mp4` as the layout and camera reference, the asset photos as the look, and the
 director sheet's story and lighting notes as the prompt. Tell the generator what each block is ("the orange block is the orange
@@ -215,7 +200,6 @@ Files: `app.py` (the site), `agent.py` (the Claude loop and job folders), `stage
 
 ## Tests
 `python -m unittest discover tests` (logic checks, the whole loop with a mock Claude and fake Blender, reshoots, security).
-
 
 ## How Claude works on each job
 
